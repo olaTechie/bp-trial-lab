@@ -1,11 +1,13 @@
-# BP Trial Lab
+# BP Trial Lab 2.0
 
-[Open the interactive study companion](https://olatechie.github.io/bp-trial-lab/)
+[Open BP Trial Lab](https://olatechie.github.io/bp-trial-lab/) · [Previous version](https://olatechie.github.io/bp-trial-lab/v1/)
 
-Does AI-enabled coaching lower systolic blood pressure more than matched rule-based coaching? Explore a four-arm virtual clinical trial of usual care, digital tracking, rule-based coaching and AI-enabled coaching.
+Explore the evidence for hypertension chatbots, follow a synthetic participant through a shared clinic and compare AI coaching with a matched scripted service.
 
-Start with **Study guide** to follow the systematic review from pairwise meta-analysis through trial sequential analysis, network meta-analysis, virtual clinical trial simulation and interactive exploration. **Methods** explains the assumptions.
+Select **Guided tour** for a six-stop introduction. **Play trial** moves the trial clock. At month 18, check the pooled counts and choose **Lock database**, then **Reveal results**. The **Published example** is a separate, already revealed cohort. The **Design** area lets you change assumptions without altering the running trial.
 
-The evidence summaries use aggregate estimates. All individual profiles are synthetic. The examples illustrate trial design and cannot establish clinical efficacy. No medical advice is provided.
+The five sections include 20 views covering published evidence, study design, conduct, results and sensitivity analyses. **Use stills** reduces graphics load. All calculations and exports run in the browser. Download index.html to use it offline.
 
-The self-contained page runs locally in a modern browser. Download index.html to use it offline. The 3D scene uses Three.js. See THREE-LICENSE.txt.
+Only aggregate study estimates and synthetic individual records are used. Masking illustrates a research process and provides no real access controls. All conversations are fictional examples. The results describe simulations and cannot establish clinical efficacy.
+
+The interactive scenes use original Three.js geometry. AI-generated concept illustrations provide still views. See THREE-LICENSE.txt. The trial timeline was inspired by [Jeremy Wildfire’s Sim Study](https://jwildfire.github.io/2026/11/29/sim-study-press-play-on-a-clinical-trial.html).
