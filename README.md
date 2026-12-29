@@ -1,21 +1,29 @@
-# BP Trial Lab 2.0
+# BP Trial Lab 3.0
 
-[Open BP Trial Lab](https://olatechie.github.io/bp-trial-lab/) · [Previous version](https://olatechie.github.io/bp-trial-lab/v1/)
+[Enter the shared clinic](https://olatechie.github.io/bp-trial-lab/) or [watch the 90-second film](https://olatechie.github.io/bp-trial-lab/Explore.html?film=1).
 
-Explore the evidence for hypertension chatbots, follow a synthetic participant through a shared clinic and compare AI coaching with a matched scripted service.
+What does AI add to blood pressure care? Explore the evidence, run a virtual trial and consider who can use a chatbot when devices, money and staff time are limited. This is a research and teaching companion. All trial participants and residents in the interactive exercises are fictional.
 
-Select **Guided tour** for a six-stop introduction. **Play trial** moves the trial clock. At month 18, check the pooled counts and choose **Lock database**, then **Reveal results**. The **Published example** is a separate, already revealed cohort. The **Design** area lets you change assumptions without altering the running trial.
+## Evidence and trial design
 
-In **Conduct → Visits**, choose one of five camera positions. You can also select the tablet and blood pressure monitor directly. A missed visit opens a separate call scene. The dialogue illustrates possible outreach and leaves the outcome missing.
+- [Pairwise meta-analysis](https://olatechie.github.io/bp-trial-lab/Research.html?section=pairwise) combines four trials with 1,184 participants. The trials varied in both intervention and comparator.
+- [Trial sequential analysis](https://olatechie.github.io/bp-trial-lab/Research.html?section=sequential) distinguishes a test of benefit over zero from the effect assumed when planning the monitoring schedule.
+- [Network meta-analysis](https://olatechie.github.io/bp-trial-lab/Research.html?section=network) keeps tracking separate from usual care in the main analysis. An exploratory comparison groups both controls to connect AI and scripted coaching. No trial compared them directly.
+- [Virtual trial](https://olatechie.github.io/bp-trial-lab/Research.html?section=trial) uses a single clinic, masked follow-up, database lock and coded review before release. The primary test compares AI with scripted coaching. The illustrated workflow cannot secure assignments in a real trial.
+- [Study guide](https://olatechie.github.io/bp-trial-lab/Explore.html?study=1) links the evidence, design assumptions and community exercises. See the [analysis notes](Evidence-notes.md) and [table of aggregate sources](Research-sources.csv).
 
-In **Data checks**, inspect recruitment, records, completeness, validation, participant flow and lock readiness. Select the wall display to enlarge it. The two desktop monitors open measured and missing records during masked review. After lock, check groups A–D before revealing the results. If you selected a participant, choose **View selected participant** in the released results to follow the same record.
+The film and fixed cohort illustrate a 3 mmHg AI advantage. New trials start with a 2 mmHg assumption. Vary both in the [planner](https://olatechie.github.io/bp-trial-lab/Research.html?section=design). Power estimates describe repeated trials under assumptions. They do not establish an AI treatment effect.
 
-In **Sensitivity**, use **3D laboratory** to see the selected assumptions on the wall display. The published example and hypothetical scenarios remain separate from the running trial.
+## Participation and access
 
-In **Conduct → Follow-up**, choose **Go to the first follow-up** to see the six-month assessment. Browse completed visits, open the same patient’s record and inspect missed appointments separately. The chart groups measured and missing visits by month due.
+[Follow a policymaker](https://olatechie.github.io/bp-trial-lab/Explore.html?walkthrough=1) through six decisions or [choose your own role](https://olatechie.github.io/bp-trial-lab/Explore.html?game=1). The strategy game allows later starters. The [population lab](https://olatechie.github.io/bp-trial-lab/Population.html) compares seven ways to offer the same chatbot to one intake of 10,000 adults. See the [model assumptions](Population-methods.md) and [aggregate simulation results](Population-results.csv).
 
-The five sections include 20 views covering published evidence, study design, conduct, results and sensitivity analyses. **Use stills** reduces graphics load. All calculations and exports run in the browser. Download index.html to use it offline.
+At the [community hearing](https://olatechie.github.io/bp-trial-lab/Hearing.html), compare a citywide lottery with priority for households with fewer resources. Read the [facilitator guide](POPULATION-PILOT.md) before using [team tools](https://olatechie.github.io/bp-trial-lab/Fieldwork.html). Use only disclosure-checked counts. No questionnaires, reports or local data files should be submitted to this repository. The site has no response collection server. The simulated community is hypothetical, with fictional cost units and no projected health outcomes.
 
-Only aggregate study estimates and synthetic individual records are used. Masking illustrates a research process and provides no real access controls. All conversations are fictional examples. The results describe simulations and cannot establish clinical efficacy.
+## Offline use
 
-The interactive scenes use original Three.js geometry. Clinical and office stills are rendered from the 3D rooms. The exterior and home stills use AI-generated concept illustrations. See THREE-LICENSE.txt. The trial timeline was inspired by [Jeremy Wildfire’s Sim Study](https://jwildfire.github.io/2026/11/29/sim-study-press-play-on-a-clinical-trial.html).
+Download the repository ZIP, extract it and open index.html. The [small field kit](https://olatechie.github.io/bp-trial-lab/Field-kit.zip) contains the hearing, population lab, paper materials and team tools. Extract it and start with Hearing.html. The 3D scenes have still alternatives, and the film includes captions and a [transcript](Transcript.md).
+
+[Previous clinic edition](https://olatechie.github.io/bp-trial-lab/v2/) · [Original edition](https://olatechie.github.io/bp-trial-lab/v1/)
+
+Three.js, DM Sans and Newsreader licence files accompany this edition. OpenAI Codex assisted with code, writing and technical checks.

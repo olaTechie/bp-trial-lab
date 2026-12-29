@@ -1,0 +1,25 @@
+key,value,unit,file,field,query,conversion
+pooled,-3.93235717888147,mmHg,output/data-analysis/results/sbp/direct_comparisons.csv,MD,comparator=Usual care or tracking app & estimator=DL & inference=z,identity
+lo,-6.86428107692126,mmHg,output/data-analysis/results/sbp/direct_comparisons.csv,lower,comparator=Usual care or tracking app & estimator=DL & inference=z,identity
+hi,-1.00043328084168,mmHg,output/data-analysis/results/sbp/direct_comparisons.csv,upper,comparator=Usual care or tracking app & estimator=DL & inference=z,identity
+i2,74.9213105684074,percent,output/data-analysis/results/sbp/direct_comparisons.csv,I2,comparator=Usual care or tracking app & estimator=DL & inference=z,identity
+hk,-3.9516372530344,mmHg,output/data-analysis/results/sbp/direct_comparisons.csv,MD,comparator=Usual care or tracking app & estimator=REML & inference=knha,identity
+hkLo,-8.21083048488613,mmHg,output/data-analysis/results/sbp/direct_comparisons.csv,lower,comparator=Usual care or tracking app & estimator=REML & inference=knha,identity
+hkHi,0.307555978817326,mmHg,output/data-analysis/results/sbp/direct_comparisons.csv,upper,comparator=Usual care or tracking app & estimator=REML & inference=knha,identity
+people,1184,analysed participants,output/data-analysis/results/sbp/direct_comparisons.csv,n,comparator=Usual care or tracking app & estimator=DL & inference=z,identity
+studies,4,trials,output/data-analysis/results/sbp/direct_comparisons.csv,trials,comparator=Usual care or tracking app & estimator=DL & inference=z,identity
+z,2.62874437160804,Z,output/data-analysis/superiority/sequential_tests.csv,z,series=Primary & through=Yang & n=1184 & margin=0,identity
+boundary,2.31996120811027,Z,output/data-analysis/superiority/sequential_tests.csv,limit,series=Primary & through=Yang & n=1184 & margin=0,identity
+z3,0.62327214309921,Z,output/data-analysis/superiority/sequential_tests.csv,z,series=Primary & through=Yang & n=1184 & margin=3,identity
+z5,-0.713709342573344,Z,output/data-analysis/superiority/sequential_tests.csv,z,series=Primary & through=Yang & n=1184 & margin=5,identity
+required,1482,participants,output/data-analysis/results/sbp/tsa_summary.csv,target,label=Primary & power=0.9 & delta=5,identity
+network,-4.74775297103596,mmHg,output/data-analysis/results/completion/cinema.csv,estimate,outcome=SBP mmHg & contrast=CB_UC,identity
+nlo,-9.79503004487813,mmHg,output/data-analysis/results/completion/cinema.csv,low,outcome=SBP mmHg & contrast=CB_UC,identity
+nhi,0.90044844693175,mmHg,output/data-analysis/results/completion/cinema.csv,high,outcome=SBP mmHg & contrast=CB_UC,identity
+indirect,1.01667720540133,mmHg,output/data-analysis/results/connected/connected_network.csv,median,outcome=SBP & case=Grouped & contrast=AI-Rule & direct_trials=0,identity
+ilo,-10.2319958902678,mmHg,output/data-analysis/results/connected/connected_network.csv,lower,outcome=SBP & case=Grouped & contrast=AI-Rule & direct_trials=0,identity
+ihi,12.5875538302156,mmHg,output/data-analysis/results/connected/connected_network.csv,upper,outcome=SBP & case=Grouped & contrast=AI-Rule & direct_trials=0,identity
+power2,58.45,percent,output/data-analysis/results/connected/four_arm_power.csv,p_superiority,scenario=Increment2 & sd=15 & N=2476 & comparison=AI-Rule & true_MD=-2,multiply by 100
+power3,89.85,percent,output/data-analysis/results/connected/four_arm_power.csv,p_superiority,scenario=Increment3 & sd=15 & N=2476 & comparison=AI-Rule & true_MD=-3,multiply by 100
+size2,5568,randomised participants,output/data-analysis/results/connected/sample_size.csv,total,effect=2 & sd=15 & loss=0.15 & alpha=0.025,identity
+size3,2476,randomised participants,output/data-analysis/results/connected/sample_size.csv,total,effect=3 & sd=15 & loss=0.15 & alpha=0.025,identity

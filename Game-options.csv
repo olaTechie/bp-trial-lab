@@ -1,0 +1,109 @@
+difficulty,month,event,role,option,title,loan_capacity,setup_capacity,fee_cu,waiver_coverage_pct,continuation_pct,priority,extra_cu,budget_cu,planned_follow_up_change_pp,new_issue,review_prior_issues
+Standard,1,Device shortage,Patient,A,A loan desk in Riverside,720,1000,3,100,first intake,Riverside,0,250000,0,none,no
+Standard,1,Device shortage,Patient,B,Peer support in every district,480,1950,3,100,first intake,citywide,0,250000,0,none,no
+Standard,1,Device shortage,Patient,C,Start with a free service,220,1450,0,100,first intake,citywide,0,250000,0,none,no
+Standard,1,Device shortage,Clinician,A,One shared reception,480,1400,3,100,first intake,citywide,1500,250000,2,none,no
+Standard,1,Device shortage,Clinician,B,Extend setup in Riverside,760,1500,3,100,first intake,Riverside,0,250000,-2,none,no
+Standard,1,Device shortage,Clinician,C,Separate queues by service,685,1940,3,100,first intake,citywide,0,250000,0,mask,no
+Standard,1,Device shortage,Policymaker,A,Divide the stock citywide,557,1809,3,100,first intake,citywide,0,250000,0,none,no
+Standard,1,Device shortage,Policymaker,B,Put Riverside first,770,1190,3,100,first intake,Riverside,0,250000,0,none,no
+Standard,1,Device shortage,Policymaker,C,Buy more phones with fee income,900,1510,4,50,first intake,citywide,0,250000,0,none,no
+Standard,2,Service disruption,Patient,A,Local data vouchers,90,120,carry,carry,98,Riverside,3800,250000,0,none,no
+Standard,2,Service disruption,Patient,B,A telephone help line,20,300,carry,carry,96,citywide,1700,250000,2,none,no
+Standard,2,Service disruption,Patient,C,Wait for service to return,0,0,carry,carry,90,citywide,0,250000,-4,none,no
+Standard,2,Service disruption,Clinician,A,Use neutral callbacks,25,175,carry,carry,97,citywide,2400,250000,3,none,yes
+Standard,2,Service disruption,Clinician,B,Offer walk-in support,90,290,carry,carry,98,citywide,0,250000,-2,none,no
+Standard,2,Service disruption,Clinician,C,Contact online users first,0,80,carry,carry,94,citywide,0,250000,-3,selective,no
+Standard,2,Service disruption,Policymaker,A,Open neighbourhood hubs,125,200,carry,carry,98,Riverside,5100,250000,0,none,no
+Standard,2,Service disruption,Policymaker,B,Contract a backup network,10,90,carry,carry,99,citywide,6600,250000,1,none,no
+Standard,2,Service disruption,Policymaker,C,Keep the original contract,0,60,carry,carry,91,citywide,0,250000,-2,none,no
+Standard,3,Funding reduction,Patient,A,Protect every waiver,30,155,3,100,98,citywide,0,210000,0,none,no
+Standard,3,Funding reduction,Patient,B,Negotiate a lower fee,55,120,1,100,99,citywide,0,210000,0,none,no
+Standard,3,Funding reduction,Patient,C,Fund a neighbourhood loan pool,140,125,4,100,97,Riverside,0,210000,0,none,no
+Standard,3,Funding reduction,Clinician,A,Keep the follow-up team,20,50,carry,carry,96,citywide,1300,210000,2,none,no
+Standard,3,Funding reduction,Clinician,B,Combine neutral call shifts,45,180,carry,carry,98,citywide,2300,210000,1,none,yes
+Standard,3,Funding reduction,Clinician,C,Pause reminder calls,95,250,carry,carry,98,citywide,0,210000,-5,none,no
+Standard,3,Funding reduction,Policymaker,A,Maintain full waivers,10,120,3,100,98,citywide,0,210000,0,none,no
+Standard,3,Funding reduction,Policymaker,B,Increase contributions,75,130,5,60,96,citywide,0,210000,0,none,no
+Standard,3,Funding reduction,Policymaker,C,Protect access in Riverside,125,160,2,100,98,Riverside,0,210000,0,none,no
+Standard,4,Staff shortage,Patient,A,Ask for private time slots,20,90,carry,carry,97,citywide,1100,210000,2,none,yes
+Standard,4,Staff shortage,Patient,B,Organise peer-led setup,90,230,carry,carry,98,Riverside,0,210000,-2,none,no
+Standard,4,Staff shortage,Patient,C,Propose one visit for everything,50,150,carry,carry,99,citywide,0,210000,0,mask,no
+Standard,4,Staff shortage,Clinician,A,Protect a masked assessor,10,80,carry,carry,97,citywide,2600,210000,3,none,yes
+Standard,4,Staff shortage,Clinician,B,Move visits to next week,65,185,carry,carry,98,citywide,0,210000,-3,none,no
+Standard,4,Staff shortage,Clinician,C,Use coaches as assessors,105,260,carry,carry,98,citywide,0,210000,3,mask,no
+Standard,4,Staff shortage,Policymaker,A,Finance independent relief staff,25,155,carry,carry,98,citywide,4650,210000,3,none,yes
+Standard,4,Staff shortage,Policymaker,B,Protect the support desk,105,180,carry,carry,99,Riverside,0,210000,-3,none,no
+Standard,4,Staff shortage,Policymaker,C,Freeze temporary posts,0,20,carry,carry,94,citywide,0,210000,-4,none,no
+Standard,5,Drop in engagement,Patient,A,Keep a low-data option,65,220,2,100,99,Riverside,2400,210000,0,none,no
+Standard,5,Drop in engagement,Patient,B,Offer optional check-ins,20,80,carry,carry,97,citywide,800,210000,2,none,no
+Standard,5,Drop in engagement,Patient,C,Support a fee holiday,30,110,0,carry,100,citywide,0,210000,0,none,no
+Standard,5,Drop in engagement,Clinician,A,Call everyone due a visit,10,100,carry,carry,96,citywide,1850,210000,4,none,yes
+Standard,5,Drop in engagement,Clinician,B,Prioritise active app users,55,145,carry,carry,99,citywide,0,210000,1,selective,no
+Standard,5,Drop in engagement,Clinician,C,Extend drop-in hours,110,200,carry,carry,98,Riverside,0,210000,-2,none,no
+Standard,5,Drop in engagement,Policymaker,A,Fund low-data access,85,165,carry,100,99,Riverside,3750,210000,0,none,no
+Standard,5,Drop in engagement,Policymaker,B,Keep staff on existing contracts,10,40,carry,carry,93,citywide,0,210000,-2,none,no
+Standard,5,Drop in engagement,Policymaker,C,Restore universal waivers,40,90,3,100,97,citywide,0,210000,1,none,no
+Standard,6,Final checks,Patient,A,Request an independent review,15,75,carry,carry,98,citywide,2350,210000,1,none,yes
+Standard,6,Final checks,Patient,B,Ask for assisted appointments,45,105,carry,carry,99,Riverside,0,210000,3,none,no
+Standard,6,Final checks,Patient,C,Publish only completed visits,0,0,carry,carry,98,citywide,0,210000,0,records,no
+Standard,6,Final checks,Clinician,A,Reconcile the coded records,0,75,carry,carry,97,citywide,1250,210000,0,none,yes
+Standard,6,Final checks,Clinician,B,Offer one last neutral visit,20,60,carry,carry,98,citywide,1350,210000,4,none,no
+Standard,6,Final checks,Clinician,C,Treat missing visits as complete,0,140,carry,carry,99,citywide,0,210000,0,records,no
+Standard,6,Final checks,Policymaker,A,Commission a final audit,0,60,carry,carry,97,citywide,3300,210000,2,none,yes
+Standard,6,Final checks,Policymaker,B,Invest in the waiting list,105,160,carry,carry,98,Riverside,0,210000,0,none,no
+Standard,6,Final checks,Policymaker,C,Release before reconciliation,0,0,carry,carry,97,citywide,0,210000,0,records,no
+Under pressure,1,Device shortage,Patient,A,A loan desk in Riverside,684,950,3,100,first intake,Riverside,0,250000,0,none,no
+Under pressure,1,Device shortage,Patient,B,Peer support in every district,456,1852,3,100,first intake,citywide,0,250000,0,none,no
+Under pressure,1,Device shortage,Patient,C,Start with a free service,209,1377,0,100,first intake,citywide,0,250000,0,none,no
+Under pressure,1,Device shortage,Clinician,A,One shared reception,456,1330,3,100,first intake,citywide,1500,250000,2,none,no
+Under pressure,1,Device shortage,Clinician,B,Extend setup in Riverside,722,1425,3,100,first intake,Riverside,0,250000,-2,none,no
+Under pressure,1,Device shortage,Clinician,C,Separate queues by service,650,1843,3,100,first intake,citywide,0,250000,0,mask,no
+Under pressure,1,Device shortage,Policymaker,A,Divide the stock citywide,529,1718,3,100,first intake,citywide,0,250000,0,none,no
+Under pressure,1,Device shortage,Policymaker,B,Put Riverside first,731,1130,3,100,first intake,Riverside,0,250000,0,none,no
+Under pressure,1,Device shortage,Policymaker,C,Buy more phones with fee income,855,1434,4,50,first intake,citywide,0,250000,0,none,no
+Under pressure,2,Service disruption,Patient,A,Local data vouchers,85,114,carry,carry,98,Riverside,3800,250000,0,none,no
+Under pressure,2,Service disruption,Patient,B,A telephone help line,19,285,carry,carry,96,citywide,1700,250000,2,none,no
+Under pressure,2,Service disruption,Patient,C,Wait for service to return,0,0,carry,carry,90,citywide,0,250000,-4,none,no
+Under pressure,2,Service disruption,Clinician,A,Use neutral callbacks,23,166,carry,carry,97,citywide,2400,250000,3,none,yes
+Under pressure,2,Service disruption,Clinician,B,Offer walk-in support,85,275,carry,carry,98,citywide,0,250000,-2,none,no
+Under pressure,2,Service disruption,Clinician,C,Contact online users first,0,76,carry,carry,94,citywide,0,250000,-3,selective,no
+Under pressure,2,Service disruption,Policymaker,A,Open neighbourhood hubs,118,190,carry,carry,98,Riverside,5100,250000,0,none,no
+Under pressure,2,Service disruption,Policymaker,B,Contract a backup network,9,85,carry,carry,99,citywide,6600,250000,1,none,no
+Under pressure,2,Service disruption,Policymaker,C,Keep the original contract,0,57,carry,carry,91,citywide,0,250000,-2,none,no
+Under pressure,3,Funding reduction,Patient,A,Protect every waiver,28,147,3,100,98,citywide,0,200000,0,none,no
+Under pressure,3,Funding reduction,Patient,B,Negotiate a lower fee,52,114,1,100,99,citywide,0,200000,0,none,no
+Under pressure,3,Funding reduction,Patient,C,Fund a neighbourhood loan pool,133,118,4,100,97,Riverside,0,200000,0,none,no
+Under pressure,3,Funding reduction,Clinician,A,Keep the follow-up team,19,47,carry,carry,96,citywide,1300,200000,2,none,no
+Under pressure,3,Funding reduction,Clinician,B,Combine neutral call shifts,42,171,carry,carry,98,citywide,2300,200000,1,none,yes
+Under pressure,3,Funding reduction,Clinician,C,Pause reminder calls,90,237,carry,carry,98,citywide,0,200000,-5,none,no
+Under pressure,3,Funding reduction,Policymaker,A,Maintain full waivers,9,114,3,100,98,citywide,0,200000,0,none,no
+Under pressure,3,Funding reduction,Policymaker,B,Increase contributions,71,123,5,60,96,citywide,0,200000,0,none,no
+Under pressure,3,Funding reduction,Policymaker,C,Protect access in Riverside,118,152,2,100,98,Riverside,0,200000,0,none,no
+Under pressure,4,Staff shortage,Patient,A,Ask for private time slots,19,85,carry,carry,97,citywide,1100,200000,2,none,yes
+Under pressure,4,Staff shortage,Patient,B,Organise peer-led setup,85,218,carry,carry,98,Riverside,0,200000,-2,none,no
+Under pressure,4,Staff shortage,Patient,C,Propose one visit for everything,47,142,carry,carry,99,citywide,0,200000,0,mask,no
+Under pressure,4,Staff shortage,Clinician,A,Protect a masked assessor,9,76,carry,carry,97,citywide,2600,200000,3,none,yes
+Under pressure,4,Staff shortage,Clinician,B,Move visits to next week,61,175,carry,carry,98,citywide,0,200000,-3,none,no
+Under pressure,4,Staff shortage,Clinician,C,Use coaches as assessors,99,247,carry,carry,98,citywide,0,200000,3,mask,no
+Under pressure,4,Staff shortage,Policymaker,A,Finance independent relief staff,23,147,carry,carry,98,citywide,4650,200000,3,none,yes
+Under pressure,4,Staff shortage,Policymaker,B,Protect the support desk,99,171,carry,carry,99,Riverside,0,200000,-3,none,no
+Under pressure,4,Staff shortage,Policymaker,C,Freeze temporary posts,0,19,carry,carry,94,citywide,0,200000,-4,none,no
+Under pressure,5,Drop in engagement,Patient,A,Keep a low-data option,61,209,2,100,99,Riverside,2400,200000,0,none,no
+Under pressure,5,Drop in engagement,Patient,B,Offer optional check-ins,19,76,carry,carry,97,citywide,800,200000,2,none,no
+Under pressure,5,Drop in engagement,Patient,C,Support a fee holiday,28,104,0,carry,100,citywide,0,200000,0,none,no
+Under pressure,5,Drop in engagement,Clinician,A,Call everyone due a visit,9,95,carry,carry,96,citywide,1850,200000,4,none,yes
+Under pressure,5,Drop in engagement,Clinician,B,Prioritise active app users,52,137,carry,carry,99,citywide,0,200000,1,selective,no
+Under pressure,5,Drop in engagement,Clinician,C,Extend drop-in hours,104,190,carry,carry,98,Riverside,0,200000,-2,none,no
+Under pressure,5,Drop in engagement,Policymaker,A,Fund low-data access,80,156,carry,100,99,Riverside,3750,200000,0,none,no
+Under pressure,5,Drop in engagement,Policymaker,B,Keep staff on existing contracts,9,38,carry,carry,93,citywide,0,200000,-2,none,no
+Under pressure,5,Drop in engagement,Policymaker,C,Restore universal waivers,38,85,3,100,97,citywide,0,200000,1,none,no
+Under pressure,6,Final checks,Patient,A,Request an independent review,14,71,carry,carry,98,citywide,2350,200000,1,none,yes
+Under pressure,6,Final checks,Patient,B,Ask for assisted appointments,42,99,carry,carry,99,Riverside,0,200000,3,none,no
+Under pressure,6,Final checks,Patient,C,Publish only completed visits,0,0,carry,carry,98,citywide,0,200000,0,records,no
+Under pressure,6,Final checks,Clinician,A,Reconcile the coded records,0,71,carry,carry,97,citywide,1250,200000,0,none,yes
+Under pressure,6,Final checks,Clinician,B,Offer one last neutral visit,19,57,carry,carry,98,citywide,1350,200000,4,none,no
+Under pressure,6,Final checks,Clinician,C,Treat missing visits as complete,0,133,carry,carry,99,citywide,0,200000,0,records,no
+Under pressure,6,Final checks,Policymaker,A,Commission a final audit,0,57,carry,carry,97,citywide,3300,200000,2,none,yes
+Under pressure,6,Final checks,Policymaker,B,Invest in the waiting list,99,152,carry,carry,98,Riverside,0,200000,0,none,no
+Under pressure,6,Final checks,Policymaker,C,Release before reconciliation,0,0,carry,carry,97,citywide,0,200000,0,records,no

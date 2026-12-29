@@ -1,0 +1,15 @@
+BP TRIAL LAB  /  SIX MONTHS IN HARBOUR CITY
+
+Unzip the folder. Keep all files together. Open Explore.html in a current browser. No internet connection or account is needed.
+
+Choose Patient, Clinician or Policymaker. In each of six months try different responses, check the consequences, then confirm one. You may switch roles. Under pressure gives you fewer devices and setup sessions and a deeper funding cut.
+
+Select District map to explore the four areas. Use Residents, Costs, Trial and Goals to see what is changing. Select a past month to inspect your earlier decision. In the community meeting hear all three perspectives, compare a different decision and save the aggregate brief. Try to meet the five commitments and still reach Maya. In Compare plans, choose Maya, Follow-up or Equity. Each button tests a single change and shows its effect compared with your run.
+
+Back to film opens the 90-second journey, with the original role exercises, trial design and community tools. Resume campaign brings you back. Your game is kept in this tab until you restart, reload or close it. If motion is reduced, the image may be still. The game also works without 3D graphics.
+
+All people, service costs and operational events are fictional. CU are cost units. This exercise makes no prediction of treatment benefit. The city and clinical trial are separate simulations. No game choices are sent or stored. The optional reader pilot and area checks in Review.html use separate aggregate counts. The static scenario files belong to the earlier community lab.
+
+GAME-OPERATIONS.md explains the community accounting. GAME-TRIAL.md explains the trial assumptions. Captions.vtt and Transcript.md accompany the film. For the earlier community lab and group pilot see Impact-Readme.txt and Reader-guide.txt.
+
+For a practice run, open Worked-example.md after playing. Game-options.csv lists every monthly package for each difficulty. The word carry means the fee or waiver from the previous month continues. Continuation applies only to existing users who can pay or qualify for a waiver. Capacity limits apply to new devices and setup sessions. A change in trial follow-up is measured in percentage points. The issue codes mask, selective and records indicate threats to masking, selective follow-up and record discrepancies.

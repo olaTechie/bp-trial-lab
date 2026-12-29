@@ -1,0 +1,9 @@
+district,group,policy,definitions_match,price_match,access_rules_match,eligible,invited,started,known_m6,active_m6,none,device_only,setup_only,fee_only,device_setup_only,device_fee_only,setup_fee_only,device_setup_fee
+harbour,constrained,,,,,,,,,,,,,,,,,
+harbour,other,,,,,,,,,,,,,,,,,
+central,constrained,,,,,,,,,,,,,,,,,
+central,other,,,,,,,,,,,,,,,,,
+hillside,constrained,,,,,,,,,,,,,,,,,
+hillside,other,,,,,,,,,,,,,,,,,
+riverside,constrained,,,,,,,,,,,,,,,,,
+riverside,other,,,,,,,,,,,,,,,,,

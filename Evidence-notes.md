@@ -1,0 +1,16 @@
+# Interpreting the evidence
+
+The source table lists the 24 aggregate values in the study guide. Its file names identify the original analysis outputs. The four trials compared chatbots with usual care or a tracking app.
+
+| Keys | Source | Reading |
+| --- | --- | --- |
+| `pooled`, `lo`, `hi`, `i2`, `people`, `studies` | Direct comparisons (results/sbp/direct_comparisons.csv) | Four trials, 1,184 analysed participants. Chatbot programmes versus usual care or tracking. DerSimonian–Laird mean difference −3.93 mmHg, 95% confidence interval −6.86 to −1.00. I² 74.92%. |
+| `hk`, `hkLo`, `hkHi` | Direct comparisons (results/sbp/direct_comparisons.csv) | REML with Hartung–Knapp inference gives −3.95 mmHg, 95% confidence interval −8.21 to 0.31. This sensitivity interval includes zero. |
+| `z`, `boundary`, `z3`, `z5` | Superiority tests (superiority/sequential_tests.csv) | Control minus programme is positive for lower systolic pressure with the programme. The final primary update through Yang gives Z values 2.629, 0.623 and −0.714 for margins of 0, 3 and 5 mmHg. Only the first exceeds the common 2.320 benefit boundary. The repeated interval for benefit is 0.46 to 7.40 mmHg. |
+| `required` | Sequential summary (results/sbp/tsa_summary.csv) | The original schedule anticipated 5 mmHg and targeted 90% power. The four studies supplied 1,184 of the required 1,482 participants. Changing the monitoring schedule and changing the tested margin answer different questions. |
+| `network`, `nlo`, `nhi` | Network confidence assessment (results/completion/cinema.csv) | Chatbot programmes versus usual care, −4.75 mmHg, 95% credible interval −9.80 to 0.90. This model keeps tracking separate. Confidence was very low for sub-Saharan African primary care. |
+| `indirect`, `ilo`, `ihi` | Technology network (results/connected/connected_network.csv) | AI-labelled versus scripted intervention, +1.02 mmHg, 95% credible interval −10.23 to 12.59. No direct comparison. The model connects these technologies by grouping tracking and usual care under a common non-chatbot comparator. See the original comparator assignments (results/connected/inputs.csv). |
+| `power2`, `power3` | Repeated virtual trials (results/connected/four_arm_power.csv) | At 2,476 randomised participants and residual SD 15 mmHg, superiority occurred in 58.45% and 89.85% of simulations under assumed additional AI reductions of 2 and 3 mmHg. These are conditional powers. The film uses a separate check simulating individual participants (58.32% and 90.37%, respectively), also with 20,000 trials per setting. The game uses a separate normal approximation, 58.03% at 2 mmHg and 85% expected follow-up. |
+| `size2`, `size3` | Trial sizing (results/connected/sample_size.csv) | For 90% target power, the corresponding planned totals are 5,568 and 2,476 across four equal arms, allowing 15% loss. The 5,568 total lies beyond the simulated grid. |
+
+The simulation script (15_four_arms.R) uses 20,000 repetitions per setting and one-sided 2.5% significance for AI versus matched scripted coaching. Both network comparisons and the pooled analysis use first service minus comparator, so lower values favour the first service. The sequential tests reverse this sign. The effect assumptions for the virtual trial do not measure the efficacy of a future AI chatbot.

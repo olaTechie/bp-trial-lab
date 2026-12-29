@@ -1,0 +1,67 @@
+BP TRIAL LAB   /   FACILITATOR GUIDE
+Community equity   ·   Formative testing   ·   Aggregate responses only
+
+Purpose
+Can readers follow the story, find who is excluded, distinguish participation
+from sustained use, interpret power and return to the film? Use these tasks
+to revise the app. Do not treat comprehension as validation of service rates.
+
+Preparation
+Use a single browser profile and one tab per facilitated group. Use a new
+profile for another group. A suggested first round is three readers from
+each of the patient, frontline clinical and service-planning perspectives.
+Include people who need support, use basic phones, share devices or have
+limited connectivity. These are recruitment suggestions, not a sample-size
+claim. The app records the role chosen in the exercise, never a real job,
+diagnosis or identity. The group report cannot link responses across items.
+
+Use the app in the reader's preferred setting where possible. Offer a
+read-aloud or assisted route if requested. For offline paper use, read
+the same prompts and tally one count at a time on a shared blank form.
+Never save individual sheets. Avoid entering the same group twice.
+
+Suggested introduction
+“We are testing the design. You can stop or skip any question. Please
+avoid sharing personal or health details. If you choose to contribute,
+the app adds your answers to separate totals. It does not save a person’s
+response sheet. Once counted, an answer cannot be separated back out.”
+
+How to run it
+1. Extract the package and open index.html. Select Back to film, then Reader test. Use
+   Rehearsal for a practice session. Rehearsals cannot contribute.
+2. Use Start reader test for a reader who wants to try the exercise.
+   Select a perspective and device. Read each request as shown. Let the
+   reader act first. If assistance is needed, give one clue and let them
+   report the assistance. “Record task” is a self-report, not a recording.
+3. The five tasks cover a decision, Maya and the mixed support offer, trial
+   power, unequal continuation in Equity, and return to the film. After each
+   task, choose On my own, With help, I couldn’t do this or Skip this task.
+4. The app then asks four interpretation questions, an ease rating and an
+   obstacle question. Allow the reader to answer before discussing results.
+5. Readers decide whether to discard or add to totals. Use Start fresh
+   between readers. Reloading clears the fictional choices and retains the
+   browser tally. Do not run multiple simultaneous tabs. Closing a task
+   window alone does not discard the current exercise.
+6. At the end open Reader test → Group totals. Export one JSON per group.
+   Export requires three contributions on this browser. A small group can
+   still be identifiable. Keep the file private. Do not circulate a sequence
+   of exports. Browser data can be lost if storage is cleared or unavailable.
+7. Open Review.html in the package. Choose the group file(s). Check rejected
+   and duplicated totals before interpreting the counts. The page can also
+   read a separate area CSV. The review is local. Nothing is submitted.
+
+Facilitator key for discussion after completion
+• Maya still lacks a suitable phone despite the three city targets being met.
+• About 58 in 100 simulated trials detect an assumed 2 mmHg difference.
+• The community and the virtual trial are separate fictional populations.
+• In Unequal continuation, 4,659 of 6,177 starters continue. This is 75.42%
+  of starters and 46.59% of 10,000 eligible residents. Riverside is lowest
+  with 664 of 2,500 residents active at six months.
+
+After the round
+Count requests for help and unfinished tasks separately from skips. For each
+question give the correct count, number answered and skips. Prioritise any
+confusion between access, power and clinical benefit. Review repeated
+navigation problems on the relevant device. Revise the affected prompt or
+display and repeat with new readers. Keep rounds separate. Small formative
+groups cannot establish population rates or prove accessibility.

@@ -1,0 +1,23 @@
+BP TRIAL LAB 3.0
+Hypertension chatbots, virtual trials and access to care
+
+Extract the complete folder. Open index.html in a current browser. The shared clinic is the starting point. For a smaller download use Field-kit.zip. Everything in the extracted package works offline.
+
+EVIDENCE AND THE VIRTUAL TRIAL
+Use the Evidence section for the three analyses of published studies. Research.html opens the full explorer. The network comparison of AI with scripted coaching is indirect. Study selection, monitoring assumptions and uncertainty are available from the Evidence tabs. See Evidence-notes.md and Research-sources.csv.
+
+Enter the clinic to run a separate trial with four groups. Try 2 mmHg and 3 mmHg as assumed additional benefits of AI over matched scripted coaching. In Conduct, use the same clinic for everyone. Inspect six-month readings without seeing assignments. Complete follow-up, inspect the records, lock the data and check coded groups before revealing the results. This models masking for teaching. A browser cannot enforce real trial security.
+
+FILM AND GAME
+Watch the film to follow a fixed 90-second example. Pause to make a decision as a patient, clinician, policymaker or investigator. The film uses a 3 mmHg assumption. For a text account open Transcript.md. For playback without 3D keep Inside-a-virtual-trial.mp4 in this folder.
+
+Policy game starts a guided six-month campaign as a policymaker under pressure. Press Play tour or move one month at a time. Choose a response to take over. In Compare plans, try protecting the support desk in month four. The full game in Explore.html has three roles. Play-First.txt and Worked-example.md explain the rules. The game starts with a 2 mmHg assumption and a separate trial.
+
+COMMUNITY
+Population.html compares seven implementation strategies in a hypothetical service with a single intake of 10,000 adults. The six-month game allows later starts. Do not combine their totals. Neither model estimates a change in blood pressure. See Population-methods.md and the summary in Population-results.csv.
+
+Hearing.html opens the community meeting. For a facilitated session open Fieldwork.html, read POPULATION-PILOT.md and choose Open reader screen. Print Reader-sheet.pdf for readers. Keep the facilitator answer key separate. The earlier equity exercise and the game have separate guides and tallies. Collect only disclosure-checked group counts. The tools read files locally. Keep all completed files outside the companion folder.
+
+All virtual residents, trial participants and game prices are fictional. Practice reports use simulated examples. There are no participant-level clinical records, real reader results or local validation data in this package. Clinical decisions require qualified care.
+
+The 3D scenes use Three.js. Fonts are DM Sans and Newsreader. Licences are included. OpenAI Codex assisted with programming, documentation and technical checks.
