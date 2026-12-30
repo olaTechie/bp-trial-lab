@@ -1,8 +1,14 @@
-# BP Trial Lab 3.1
+# BP Trial Lab 3.2
 
 [Enter the shared clinic](https://olatechie.github.io/bp-trial-lab/) or [watch the 90-second film](https://olatechie.github.io/bp-trial-lab/Explore.html?film=1).
 
 What does AI add to blood pressure care? Explore the evidence, run a virtual trial and consider who can use a chatbot when devices, money and staff time are limited. This is a research and teaching companion. All trial participants and residents in the interactive exercises are fictional.
+
+## Trial planner
+
+[Compare four allocations](https://olatechie.github.io/bp-trial-lab/Planner.html) for a pooled individual trial in South Africa, Nigeria and Uganda. The weighted candidate assigns twice as many people to each coaching arm as to usual care or tracking. Holding both coaching arms fixed preserves primary precision. The smaller comparator groups make other estimates less precise.
+
+Use the six sections to examine precision, power, single-country recruitment thresholds, partial digital support expenditure, a separate participation exercise and three decisions. Open Methods & data for the sources and nine tables. The saved CSV includes the trial scenario and a separately labelled population exercise. All calculations use aggregate data. The comparisons are hypothetical. Prices cover phones and data alone.
 
 ## Evidence and trial design
 

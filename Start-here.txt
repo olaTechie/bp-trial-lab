@@ -1,4 +1,4 @@
-BP TRIAL LAB 3.1
+BP TRIAL LAB 3.2
 Hypertension chatbots, virtual trials and access to care
 
 Extract the complete folder. Open index.html in a current browser. The shared clinic is the starting point. For a smaller download use Field-kit.zip. Everything in the extracted package works offline.
@@ -9,6 +9,8 @@ Use the Evidence section for the three analyses of published studies. Research.h
 Enter the clinic to run a separate trial with four groups. Try 2 mmHg and 3 mmHg as assumed additional benefits of AI over matched scripted coaching. In Conduct, use the same clinic for everyone. Inspect six-month readings without seeing assignments. Complete follow-up, inspect the records, lock the data and check coded groups before revealing the results. This models masking for teaching. A browser cannot enforce real trial security.
 
 STUDY SETTINGS
+Open Planner.html for the weighted four-arm candidate. Compare layouts, vary the planning standard deviation, examine the power and clinic scenarios and review six months of digital support costs. Equity uses a separate population of 10,000. Challenge asks you to make three decisions with fixed assumptions. Save scenario exports a local CSV. Methods & data links the nine tables used for these exercises. Published source links need internet access.
+
 Open Settings.html to compare access assumptions for South Africa, Nigeria and Uganda. National income categories describe the proposed settings. They do not determine model inputs. The 2024 Global Findex main-phone proportions are survey benchmarks for people aged 15 or older. Service results are hypothetical. Open Trial design to explore the separate pooled comparison with equal enrolment across all three countries and four arms.
 
 FILM AND GAME
