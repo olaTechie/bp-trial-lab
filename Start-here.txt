@@ -1,12 +1,19 @@
-BP TRIAL LAB 3.2
+BP TRIAL LAB 3.3
 Hypertension chatbots, virtual trials and access to care
 
 Extract the complete folder. Open index.html in a current browser. The shared clinic is the starting point. For a smaller download use Field-kit.zip. Everything in the extracted package works offline.
 
-EVIDENCE AND THE VIRTUAL TRIAL
-Use the Evidence section for the three analyses of published studies. Research.html opens the full explorer. The network comparison of AI with scripted coaching is indirect. Study selection, monitoring assumptions and uncertainty are available from the Evidence tabs. See Evidence-notes.md and Research-sources.csv.
+THE LIVING CLINIC
+Start with the entire building. Four room labels open reception, assessment, the data centre and the lab. Front, Street and Cutaway use cinematic stills. The 3D view animates the clinic. Use the play button or choose a month to see the enrolment and follow-up counts.
 
-Enter the clinic to run a separate trial with four groups. Try 2 mmHg and 3 mmHg as assumed additional benefits of AI over matched scripted coaching. In Conduct, use the same clinic for everyone. Inspect six-month readings without seeing assignments. Complete follow-up, inspect the records, lock the data and check coded groups before revealing the results. This models masking for teaching. A browser cannot enforce real trial security.
+Follow a patient from baseline to six months. At the empty chair, make a follow-up call, trace the missing record, then advance to month 18. Reconcile, lock and reveal in that order. Open the research lab to compare the example with 20,000 simulated trials. Participant flow shows recruitment, measurements, pending visits and missed visits. Enter a synthetic ID to locate a record.
+
+Play four independent challenges about masking, missed visits, reconciliation and power. You can retry every decision. Restart trial resets the teaching cohort. Reloading the page also clears challenge progress. Open the three-line menu for other tools.
+
+EVIDENCE AND THE VIRTUAL TRIAL
+Use Evidence in the research lab for the three analyses of published studies. Research.html opens the full explorer. The network comparison of AI with scripted coaching is indirect. Study selection, monitoring assumptions and uncertainty are available from the Evidence tabs. See Evidence-notes.md and Research-sources.csv.
+
+Choose Run a new 3D trial from the menu for a separate trial with four groups. Try 2 mmHg and 3 mmHg as assumed additional benefits of AI over matched scripted coaching. In Conduct, use the same clinic for everyone. Inspect six-month readings without seeing assignments. Complete follow-up, inspect the records, lock the data and check coded groups before revealing the results. This models masking for teaching. A browser cannot enforce real trial security.
 
 STUDY SETTINGS
 Open Planner.html for the weighted four-arm candidate. Compare layouts, vary the planning standard deviation, examine the power and clinic scenarios and review six months of digital support costs. Equity uses a separate population of 10,000. Challenge asks you to make three decisions with fixed assumptions. Save scenario exports a local CSV. Methods & data links the nine tables used for these exercises. Published source links need internet access.

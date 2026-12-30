@@ -1,8 +1,20 @@
-# BP Trial Lab 3.2
+# BP Trial Lab 3.3
 
 [Enter the shared clinic](https://olatechie.github.io/bp-trial-lab/) or [watch the 90-second film](https://olatechie.github.io/bp-trial-lab/Explore.html?film=1).
 
 What does AI add to blood pressure care? Explore the evidence, run a virtual trial and consider who can use a chatbot when devices, money and staff time are limited. This is a research and teaching companion. All trial participants and residents in the interactive exercises are fictional.
+
+## The living clinic
+
+The opening view shows one clinic at dusk. Choose Front, Street or Cutaway, turn the rain and room labels on or off, or choose 3D for animated arrivals, a visit and data checks. To play the 18-month trial, start the clock or jump to a month. The bars show cumulative enrolment.
+
+1. Follow a patient from the first blood pressure reading to a masked six-month visit.
+2. Visit the empty chair. Make a follow-up call and trace a second participant whose outcome is missing.
+3. Select Participant flow to explore the monthly counts and search for any enrolled synthetic identifier.
+4. In the data centre, finish follow-up, reconcile the records and lock the database. Reveal the results only after the lock.
+5. In the research lab, change the effect or sample size across 20,000 trial simulations. Explore missing visits, the role of tracking and published evidence separately.
+
+Open Challenges to try masking, a missed visit, reconciliation and statistical power. Feedback and retries stay separate from the example. The three-line menu opens the full study, the planner, community games and field tools.
 
 ## Trial planner
 
