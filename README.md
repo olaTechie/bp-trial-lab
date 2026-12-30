@@ -1,4 +1,4 @@
-# BP Trial Lab 3.0
+# BP Trial Lab 3.1
 
 [Enter the shared clinic](https://olatechie.github.io/bp-trial-lab/) or [watch the 90-second film](https://olatechie.github.io/bp-trial-lab/Explore.html?film=1).
 
@@ -13,6 +13,12 @@ What does AI add to blood pressure care? Explore the evidence, run a virtual tri
 - [Study guide](https://olatechie.github.io/bp-trial-lab/Explore.html?study=1) links the evidence, design assumptions and community exercises. See the [analysis notes](Evidence-notes.md) and [table of aggregate sources](Research-sources.csv).
 
 The film and fixed cohort illustrate a 3 mmHg AI advantage. New trials start with a 2 mmHg assumption. Vary both in the [planner](https://olatechie.github.io/bp-trial-lab/Research.html?section=design). Power estimates describe repeated trials under assumptions. They do not establish an AI treatment effect.
+
+## Study settings
+
+[Compare the three proposed study settings](https://olatechie.github.io/bp-trial-lab/Settings.html). South Africa, Nigeria and Uganda represent different regions and [World Bank income categories](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups). Income categories have no numerical role. The access exercise uses 2024 [Global Findex survey](https://www.worldbank.org/en/publication/globalfindex/download-data) smartphone shares for people aged 15 or older with separate assumptions about suitability. All other service inputs are hypothetical. These illustrations do not predict local outcomes.
+
+The [balanced trial](https://olatechie.github.io/bp-trial-lab/Settings.html?view=design) recruits equal numbers per country and arm. The pooled analysis averages the three AI-minus-scripted contrasts. It does not power national comparisons. The original single-cohort planner and fictional city are unchanged.
 
 ## Participation and access
 
