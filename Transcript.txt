@@ -1,0 +1,30 @@
+BP Trial Lab  /  The empty chair
+
+A silent animation in fictional Harbour City. All records are synthetic.
+
+00:00.0   Four trial groups share one clinic in Harbour City.
+00:06.0   Today is a six-month follow-up visit.
+00:11.0   Participant VP-0010 returns to the clinic.
+00:16.0   Reception confirms her visit using a neutral ID.
+00:21.0   The assessor cannot see which service she received.
+00:25.7   The patient sits down and rests her arm.
+00:32.0   The assessor fits the cuff to her upper arm.
+00:37.0   Her arm stays supported on the table.
+00:40.0   The cuff inflates and the monitor takes a reading.
+00:47.0   The monitor shows 130.1 mmHg systolic.
+00:50.5   Her record updates. The measured count rises by one.
+00:55.8   Thirty visits still have no measurement.
+01:01.0   Rewind to one of those visits earlier that month.
+01:05.0   The chair is empty. VP-0009 has not arrived.
+01:09.7   What can the assessor do without revealing the assigned service?
+01:14.5   The assessor attempts a call using the agreed contact method.
+01:19.0   A phone call cannot supply the missing blood pressure reading.
+01:23.0   The visit window closes without a measurement.
+01:26.5   Follow the record upstairs as the trial reaches month 18.
+01:32.0   Enrolment ends in month 12. Follow-up continues for six more months.
+01:39.0   All 2,476 participants have now reached their follow-up date.
+01:43.5   The team checks 2,116 measurements and 360 missing outcomes.
+01:48.5   Reconcile the records before locking the database.
+01:54.0   Review coded group results before revealing the assignments.
+
+At month seven, 207 visits are due. VP-0010 is shown last for illustration. VP-0009 is a separate case among 30 missing outcomes. The camera revisits that earlier appointment. The time, call and options are fictional. At month 18, 2,116 of 2,476 have six-month readings and 360 are missing. All paths preserve the fixed example.

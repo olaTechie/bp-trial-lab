@@ -1,10 +1,14 @@
-# BP Trial Lab 3.3
+# BP Trial Lab 4.0
 
-[Enter the shared clinic](https://olatechie.github.io/bp-trial-lab/) or [watch the 90-second film](https://olatechie.github.io/bp-trial-lab/Explore.html?film=1).
+[Enter Harbour City](https://olatechie.github.io/bp-trial-lab/) or [use stills](https://olatechie.github.io/bp-trial-lab/?stills=1).
 
-What does AI add to blood pressure care? Explore the evidence, run a virtual trial and consider who can use a chatbot when devices, money and staff time are limited. This is a research and teaching companion. All trial participants and residents in the interactive exercises are fictional.
+Start journey takes you to a shared clinical visit. Play a role lets you enter as a clinician, investigator, patient or policymaker. Research desk connects the published evidence to a trial design. Use stills avoids playing films and running the 3D scene.
 
-## The living clinic
+See Readme.txt for controls. For the illustrated clinic, open Clinic.html. Explore.html offers the original 90-second film. Planner.html compares allocations across South Africa, Nigeria and Uganda. The service exercise uses a fictional city. All individual records are synthetic. No personal information is needed.
+
+[Reader guide](Readme.txt) · [Trial design](https://olatechie.github.io/bp-trial-lab/?desk=design) · [Live trials](https://olatechie.github.io/bp-trial-lab/?desk=simulation) · [Illustrated clinic](https://olatechie.github.io/bp-trial-lab/Clinic.html) · [Original film](https://olatechie.github.io/bp-trial-lab/Explore.html?film=1)
+
+## The illustrated clinic
 
 The opening view shows one clinic at dusk. Choose Front, Street or Cutaway, turn the rain and room labels on or off, or choose 3D for animated arrivals, a visit and data checks. To play the 18-month trial, start the clock or jump to a month. The bars show cumulative enrolment.
 

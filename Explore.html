@@ -6549,7 +6549,21 @@ three/build/three.module.js:
    *)
 */
 </script>
-</body>
+<script>// Only installed in the private companion copy. Use the film's own chapter
+if (new URLSearchParams(location.search).has('afterVisit')){
+  const cue=()=>{
+    const research=document.querySelectorAll('#chapters .jump')[3]
+    if(research&&!research.disabled&&!document.getElementById('play').disabled) research.click()
+    else setTimeout(cue,200)
+  }
+  window.addEventListener('load',cue,{once:true})
+}
+window.addEventListener('message',e=>{
+ if(e.source!==parent||e.data!=='empty-chair-suspend')return
+ const control=document.getElementById('play')
+ if(control?.getAttribute('aria-label')==='Pause')control.click()
+})
+</script></body>
 </html>
 
 <!--

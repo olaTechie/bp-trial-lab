@@ -1,0 +1,39 @@
+BP Trial Lab   /   A walk through Harbour City
+
+A silent animation. All residents, visits and planning outcomes are synthetic.
+
+00:00  Clinic entrance
+The visit clock is paused. Walk into Harbour City Clinic.
+
+00:04  Reception
+People check in at a shared reception desk.
+
+00:09  Consultation
+The assessor is fitting a cuff in a masked visit.
+
+00:14  The staircase
+Take the west staircase to the research floor.
+
+00:20  Research corridor
+The study team works upstairs.
+
+00:24  Research lab
+The wall shows pooled outcomes at the paused visit.
+
+00:28  Back to the street
+Return along the corridor and go downstairs.
+
+00:37  Waterfront
+Head west towards Riverside.
+
+00:47  Riverside
+Maya lives at number 12. She shares a phone.
+
+00:53  Community access
+Device loans, setup support and fees affect who can join.
+
+01:01  Community hall
+Continue east to the community meeting.
+
+01:08  District results
+The hall shows simulated service access, separate from trial outcomes.
