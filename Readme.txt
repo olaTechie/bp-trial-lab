@@ -1,11 +1,13 @@
-BP Trial Lab 4.1
+BP Trial Lab 4.2
 Chatbots and blood pressure
 
 Extract the entire folder, then open index.html. The overview summarises the trial evidence. Choose a figure to explore the pooled estimate, sequential monitoring plans or treatment network. Studies and methods gives the review flow, study details and data downloads.
 
-Future trial opens an optional set of activities. The simulations use hypothetical assumptions and synthetic participants. Choose Harbour City for the 3D clinic, Harbour.html?stills=1 for the lighter route, Clinic.html for the illustrated visit or Explore.html?film=1 for the original film. The planner and research lab retain their own links. Use a recent browser with scripting enabled for interactive controls. Keep all files together.
+Use the top row to move between the overview, the three analyses and Methods. Trial tools opens the simulator, planner, research lab and community activities. Choose Explore a trial in 3D to follow a fictional patient or take a role in Harbour City. On a phone choose 3D trial or Menu. For a lighter experience, open the low-data version under Trial tools or Menu.
 
-BP Trial Lab    /    Harbour City · 4.1
+In an activity, the back link returns to your previous review section in this tab when session storage is available. Menu lists the other sections. Use the scene controls to return to the story within the clinic. Planning scenarios and fictional cases are separate from the review findings. Keep the extracted files together and enable scripting for interactive views.
+
+BP Trial Lab    /    Harbour City · 4.2
 Four roles in one city · The empty chair
 
 Open Harbour.html in a recent browser after extracting the entire folder.
@@ -14,7 +16,7 @@ uses synthetic data and requires no account. There is no sound.
 
 CHOOSE A PLAYBACK MODE
 
-Choose Use stills to skip the 3D renderer and film in the role journey.
+Choose “Use still images to save data” to skip the 3D renderer and film in the role journey.
 Open Harbour.html?stills=1 directly to avoid loading 3D on startup. Film and
 3D are available on request. The research desk and role decisions remain
 available. If a film cannot load, the player switches to still scenes.
@@ -22,7 +24,7 @@ Open Study guide on the home screen for all four roles and the illustrated clini
 
 START JOURNEY
 
-Follow the camera from the waterfront into a shared clinic. Start journey
+Follow the camera from the waterfront into a shared clinic. Follow a patient
 stops at the seated assessment. With reduced motion the opening trip is
 skipped. Choose Film to watch all ten chapters without making decisions.
 Use Go straight there to skip a walk between rooms. Return to film takes
@@ -47,7 +49,7 @@ readers on a shared device. The film case has its own temporary state.
 
 PLAY A ROLE
 
-Select Play a role, or use Roles while the film is paused. Start anywhere.
+Select Choose a role, or use Roles while the film is paused. Start anywhere.
 Try Patient, then Policymaker. Check Maya’s invitation, ask for private
 access and decide how you would like to be contacted. In the council,
 compare access across four districts, respond to a funding cut and vote.

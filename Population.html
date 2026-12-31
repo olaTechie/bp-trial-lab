@@ -121,13 +121,113 @@ progress{width:100%;accent-color:var(--mint)}.sr{position:absolute;left:-9999px;
 #sensitivity .range em{height:42px;top:-12px}
 @media(max-width:950px){#robust{display:block}#sensitivity{margin-top:18px}}
 @media(max-width:560px){#sensitivity button,.axis{grid-template-columns:1fr .9fr 76px;font-size:12px;gap:8px;padding:8px 2px}#sensitivity button small{font-size:11px}}
-.related{display:flex;gap:12px 30px;flex-wrap:wrap;margin-bottom:21px;font-size:15px}html.panelled .related,html.panelled header a{display:none}html.panelled header .wrap{height:44px;justify-content:flex-end}html.panelled .hero .wrap{padding:18px 0}html.panelled h1{font-size:40px}@media(max-width:620px){header nav>a:nth-child(2){display:none}}@media(max-width:369px){header nav>a:nth-child(3){display:none}}</style></head>
-<body><script>if(window.self!==window.top||new URLSearchParams(location.search).has("panel"))document.documentElement.classList.add("panelled")</script>
-<header><div class="wrap"><a target="_top" class="logo" href="index.html"><svg viewBox="0 0 40 26" width="38" aria-hidden="true"><path d="M1 14H10L15 3L21 23L27 10L31 14H39" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" fill="none"/></svg>BP Trial Lab</a>
-<nav><a class="visit-team" href="Hearing.html">Hearing</a><a href="Explore.html?walkthrough=1">Policy game</a><a href="Research.html">Research</a><button id="read">Methods</button></nav></div></header>
+.related{display:flex;gap:12px 30px;flex-wrap:wrap;margin-bottom:21px;font-size:15px}html.panelled .related,html.panelled header a{display:none}html.panelled header .wrap{height:44px;justify-content:flex-end}html.panelled .hero .wrap{padding:18px 0}html.panelled h1{font-size:40px}@media(max-width:620px){header nav>a:nth-child(2){display:none}}@media(max-width:369px){header nav>a:nth-child(3){display:none}}</style><link rel="stylesheet" href="navigation.css"><script>if(self!==top)document.documentElement.classList.add("bp-embedded")</script><style>
+/* Scope activity overrides separately from the bar and its menu. */
+html:has(body[data-bp-activity]), #workspace.strategy {
+  scroll-padding-top:calc(var(--bp-h) + 8px);
+}
+body[data-bp-activity] > .skip:focus {
+  position:fixed;
+  top:calc(var(--bp-h) + 6px);
+  z-index:20;
+}
+body[data-bp-activity] .bp-context {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+[data-bp-activity="Fieldwork"] aside {top:calc(var(--bp-h) + 24px)}
+[data-bp-activity="Game-review"] aside {top:calc(var(--bp-h) + 20px)}
+[data-bp-activity="Review"] section a {color:var(--forest)}
+[data-bp-activity="Population"] #read {font-size:14px;padding:7px 14px}
+[data-bp-activity="Hearing"] .bp-context {margin:clamp(16px,3vh,36px) 0 16px}
+[data-bp-activity="Hearing"] .kicker {margin:0;flex-wrap:wrap;gap:8px 18px}
+.bp-hearing-controls {display:flex;gap:10px}
+.bp-hearing-controls button {font-size:14px;padding:9px 14px}
+[data-bp-activity="Hearing"] .access-links {display:flex;flex-wrap:wrap;gap:16px}
+#lab > .tray {max-height:45dvh;overflow:auto;flex-shrink:0}
+#lab > #bp-nav, #theatre > #bp-nav {flex:none}
+
+/* The research view changes between evidence and simulations. Its live
+   status stays beside the local controls, independent of the return link. */
+#research-links .wrap {min-height:30px;padding-block:5px}
+#research-links #research-mode {font-size:13px}
+[data-bp-activity="Research"] #mast .wrap {min-height:60px}
+[data-bp-activity="Research"] #mast .brand {font-size:16px;letter-spacing:-.35px;color:var(--accent)}
+@media (min-width:941px) {
+  [data-bp-activity="Research"] #work.laboratory #cinema {top:calc(var(--bp-h) + 10px)}
+}
+@media (max-width:940px) {
+  [data-bp-activity="Research"] #mast .wrap {padding-top:6px}
+  [data-bp-activity="Research"] #nav {height:42px}
+}
+
+/* Clinic viewport calculations include the local masthead and the bar. */
+[data-bp-activity="Clinic"] {--header:54px}
+#mast #resources {width:auto;padding:0 8px;font-size:13px;font-weight:600;white-space:nowrap}
+@media (min-width:811px) {
+  [data-bp-activity="Clinic"] #mast .brand {display:none}
+}
+@media (min-width:1000px) {
+  [data-bp-activity="Clinic"] #city {
+    min-height:max(510px,calc(100svh - var(--header) - var(--dock) - var(--bp-h)));
+  }
+  [data-bp-activity="Clinic"] .encounter {min-height:calc(100svh - var(--header) - 98px - var(--bp-h))}
+}
+@media (max-width:810px) {
+  [data-bp-activity="Clinic"] #clinic.expanded #stage {
+    height:max(230px,calc(100svh - 115px - var(--bp-h)));
+  }
+}
+@media (max-width:480px) {
+  [data-bp-activity="Clinic"] #mast .brand {font-size:15px;gap:6px;padding-left:10px}
+  [data-bp-activity="Clinic"] #mast .brand svg {display:none}
+  [data-bp-activity="Clinic"] #mast .utility {padding-right:4px;gap:2px}
+}
+
+/* The original film and strategy game share a document. Their local controls
+   remain in their own rows. Keep film controls in view in both fullscreen modes. */
+[data-bp-activity="Explore"] main > header {min-height:60px}
+[data-bp-activity="Explore"] main > header .brand {font-size:18px;letter-spacing:-.4px}
+#workspace.strategy #game .g-logo {display:none}
+#workspace.strategy #game .g-header {justify-content:flex-end;padding:8px 0}
+#workspace.strategy #game .g-status {justify-content:flex-start}
+#workspace.strategy #game[data-phase=intro] {min-height:calc(100dvh - var(--bp-h))}
+#theatre:is(:fullscreen,.max) {padding-top:var(--bp-h)}
+#theatre:is(:fullscreen,.max) > #bp-nav {position:absolute;inset:0 0 auto}
+#theatre:is(:fullscreen,.max) #stage {width:min(100%,calc((100dvh - 64px - var(--bp-h))*16/9))}
+@media (max-width:930px) {
+  #workspace.strategy #game .g-header {justify-content:space-between}
+  #workspace.strategy #game .g-status {justify-content:center}
+}
+@media (max-width:425px) {
+  [data-bp-activity="Explore"] main > header .brand {font-size:14px}
+  /* Keep the film's primary controls in view on a 320px phone. */
+  .ix-context > span:first-child {border:0}
+  .ix-context .ig-film-links {justify-content:space-between;gap:4px}
+  .ix-context .ig-film-links .ig-lab {padding-inline:5px}
+  .ix-context .ig-film-links .ig-film-study svg {display:none}
+  .ix-context .ig-film-links .g-launch {margin:0;width:auto;font-size:13px;padding:8px}
+}
+
+/* Leave room above the smaller study, equity and reader dialogs. The
+   fixed bar belongs to the top dialog so it stays clickable outside it. */
+[data-bp-activity="Explore"] :is(#workspace:not(.strategy), dialog.sg-sheet) {
+  top:var(--bp-h);
+  max-height:calc(100dvh - var(--bp-h) - 16px);
+}
+:is(#workspace:not(.strategy), dialog.sg-sheet) > #bp-nav {position:fixed;inset:0 0 auto}
+[data-bp-activity="Explore"]:not(:has(> #bp-nav)),
+#workspace.strategy:not(:has(> #bp-nav)) {padding-top:var(--bp-h)}
+</style></head>
+<body data-bp-activity="Population"><div id="bp-nav" role="navigation" aria-label="BP Trial Lab" class="bp-activity"><div class="bp-row"><a href="index.html" data-bp="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M19 12H5M11 6L5 12 11 18"/></svg><span>Back to results</span></a><span class="bp-place">BP Trial Lab &nbsp; / &nbsp; <span>Community</span></span><button type="button" data-menu="results" aria-haspopup="dialog" aria-controls="bp-menu" aria-expanded="false">Results<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 9L12 15 18 9"/></svg></button><button type="button" data-menu="tools" aria-haspopup="dialog" aria-controls="bp-menu" aria-expanded="false">Trial tools<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 9L12 15 18 9"/></svg></button><a href="Harbour.html" data-bp="world" aria-label="Explore a trial in 3D"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 21 7 21 17 12 22 3 17 3 7Z M3 7 12 12 21 7M12 12V22"/></svg><span class="bp-long">Explore a trial in 3D</span><span class="bp-short">3D trial</span></a><button type="button" data-menu="all" aria-haspopup="dialog" aria-controls="bp-menu" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6H21M3 12H21M3 18H21"/></svg>Menu</button></div></div><script>if(window.self!==window.top||new URLSearchParams(location.search).has("panel"))document.documentElement.classList.add("panelled")</script>
+
 <main>
 <section class="hero"><div class="wrap">
-<div class="tag">Harbour City &nbsp; / &nbsp; Population lab</div>
+<div class="bp-context"><div class="tag">Harbour City &nbsp; / &nbsp; Population lab</div><button id="read">Methods</button></div>
 <h1>Who stays connected?</h1>
 <p>Test seven ways to offer the same hypertension chatbot to 10,000 residents. See who is still using it six months later.</p>
 <div class="sub">1,000 matched simulations &nbsp; · &nbsp; Fictional community</div>
@@ -7204,6 +7304,42 @@ progress{width:100%;accent-color:var(--mint)}.sr{position:absolute;left:-9999px;
  <span>${e.seed===43821?ae[e.scenario]:"Repeat with new seed"}</span>
  ${Ne({lo:e.lo+100,mid:e.mid+100,hi:e.hi+100},200,100)}
  <b>${X(e.mid)} <small>${se(e)}</small></b></button>`).join("");d("sensitivity").onclick=async e=>{let t=e.target.closest("[data-example]");if(!t)return;let{scenario:s,seed:n}=we[Number(t.dataset.example)];k=6,R=0,d("scenario").value=s,d("target").value=N.target,d("budget").value=N.budget,await pe(_({scenario:s,seed:n}),{...N,reference:5}),d("board").focus({preventScroll:!0}),document.querySelector(".toolbar").scrollIntoView({block:"start"})};var Be=e=>"Harbour-"+x.scenario+"-"+x.seed+"-"+e+".csv";d("summary").onclick=()=>be(Be("summary"),ve(Re(Y,h)));d("runs").onclick=()=>be(Be("runs"),Oe(Y));ne();})();
+</script><script src="navigation.js"></script><script>
+// The native top layer makes controls outside an open modal inert. Keep
+// one live bar with the active view and restore it when the view closes.
+(() => {
+  const nav = document.getElementById('bp-nav');
+  if (!nav || window.self !== window.top) return;
+  const workspace = document.querySelector('dialog#workspace, dialog#lab');
+  if (!workspace) return;
+
+  const theatre = document.getElementById('theatre');
+  const label = nav.querySelector('.bp-place span');
+  const original = label.textContent;
+  function placeNav() {
+    const guide = document.querySelector('dialog.sg-sheet[open]');
+    const fullFilm = theatre && (document.fullscreenElement === theatre || theatre.classList.contains('max'));
+    const host = guide || (workspace.open ? workspace : fullFilm ? theatre : document.body);
+    if (nav.parentElement !== host) host.prepend(nav);
+    if (theatre) {
+      label.textContent = guide ? 'Study guide'
+        : workspace.open ? (workspace.classList.contains('strategy') ? 'Strategy game'
+          : document.getElementById('workspace-title').textContent)
+        : '90-second film';
+    } else {
+      label.textContent = workspace.open ? 'Population lab' : original;
+    }
+  }
+  const observer = new MutationObserver(placeNav);
+  observer.observe(workspace, {attributeFilter: ['class', 'open']});
+  if (theatre) {
+    // The study guide is mounted on demand and removes itself on close.
+    observer.observe(document.body, {childList: true});
+    observer.observe(theatre, {attributeFilter: ['class']});
+    document.addEventListener('fullscreenchange', placeNav);
+  }
+  placeNav();
+})();
 </script></body></html>
 
 <!-- Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)

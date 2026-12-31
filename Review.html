@@ -36,14 +36,220 @@ summary{cursor:pointer;font-weight:650;padding:10px 0;color:var(--forest)}
 @media(max-width:750px){.grid{grid-template-columns:1fr}header a{font-size:14px}main{margin-top:18px}#ops{flex-wrap:wrap}}
 @media print{.grid,#ops,header,.lead,small,main>h1,summary{display:none}article{padding:0;border:0}body{background:white}main{width:100%;margin:0}table{font-size:10px}article div{overflow:visible}th,td{white-space:normal}tr{break-inside:avoid}}
 </style>
-</head>
-<body>
-<header><a href="./Explore.html?film=1">Return to the journey</a><b>BP Trial Lab</b></header>
+<style>:root{--bp-h:46px}
+@media(max-width:760px){:root{--bp-h:44px}}
+@media(max-height:560px) and (orientation:landscape){:root{--bp-h:36px}}
+/* Padding on the scroll port also shifts sticky controls when focused. */
+html:has(#bp-nav.bp-review){scroll-padding:0}
+body:has(#bp-nav.bp-review) main :is(a,button,select,summary,[id]){scroll-margin-top:112px}
+html.bp-embedded{--bp-h:0px}
+html.bp-embedded #bp-nav{display:none!important}
+#bp-nav,#bp-menu{
+ font:500 14px/1.4 BPMenu,Arial,sans-serif;letter-spacing:normal;box-sizing:border-box;
+ text-align:left;text-transform:none;pointer-events:auto;color:#112f3a;isolation:isolate;
+}
+#bp-nav *,#bp-menu *{box-sizing:border-box}
+#bp-nav{display:block;position:sticky;top:0;z-index:10010;width:100%;margin:0;padding:0;flex:none}
+#bp-nav.bp-review{background:#fbfbf7;border-block:4px solid #016b60;border-bottom:1px solid #cad7d3}
+#bp-nav .bp-row,#bp-nav .bp-analyses{display:flex;align-items:center;gap:clamp(13px,1.55vw,25px)}
+#bp-nav .bp-row{width:min(93%,1210px);margin:0 auto}
+#bp-nav a,#bp-nav button,#bp-menu a,#bp-menu button{
+ all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;
+ white-space:nowrap;text-decoration:none;font:650 14px/1.2 BPMenu,Arial,sans-serif;
+ min-height:42px;gap:6px;touch-action:manipulation;pointer-events:auto;color:inherit;
+}
+#bp-nav a::after,#bp-nav button::after,#bp-nav a::before,#bp-nav button::before{content:none}
+#bp-nav :is(a,button):focus-visible,#bp-menu :is(a,button):focus-visible{outline:3px solid #c66128;outline-offset:-2px}
+#bp-nav svg,#bp-menu svg{display:inline-block;width:18px;height:18px;flex:none;pointer-events:none}
+#bp-nav [data-menu]:not([data-menu=all]) svg{width:14px}
+#bp-nav .bp-brand{margin-right:auto;font-size:21px;font-weight:760;letter-spacing:-.8px}
+#bp-nav .bp-brand svg{width:34px;height:32px}
+#bp-nav.bp-review .bp-row{min-height:68px}
+#bp-nav .bp-analyses a{height:68px}
+#bp-nav .bp-analyses::after{content:"";height:21px;width:1px;background:#c3d2cb}
+#bp-nav .bp-analyses a[aria-current]{color:#00655a;box-shadow:inset 0 -3px #00665a;font-weight:760}
+#bp-nav.bp-review :is(a,button):hover{color:#00665a;text-decoration:underline;text-underline-offset:4px}
+#bp-nav.bp-review [data-bp=world]{background:#eff7f1;border:1px solid #82aaa0;color:#015c53;border-radius:7px;padding:0 14px}
+#bp-nav.bp-review [data-bp=world]:hover{background:#daefe7;text-decoration:none}
+#bp-nav.bp-review [data-menu=all],#bp-nav .bp-short,#bp-nav.bp-activity .bp-long{display:none}
+#bp-nav.bp-activity{height:var(--bp-h);background:#0c2a34;color:#fcfffd;box-shadow:inset 0 -1px #ffffff30}
+#bp-nav.bp-activity .bp-row{width:100%;padding:0 clamp(10px,2vw,30px);height:100%;gap:clamp(15px,2.1vw,30px)}
+#bp-nav.bp-activity :is(a,button){font-size:13px;min-height:0;height:100%;flex:none}
+#bp-nav.bp-activity :is(a,button):focus-visible{outline-color:#8adfc3}
+#bp-nav.bp-activity :is(a,button):hover{color:#a5efd1;box-shadow:inset 0 -2px #8adfc3}
+#bp-nav.bp-activity [data-bp=back]{height:calc(var(--bp-h) - 9px);border:1px solid #8eb3ad;padding:0 12px;border-radius:6px}
+#bp-nav.bp-activity .bp-place{margin-right:auto;color:#d0e6e2;font-size:13px;white-space:nowrap}
+#bp-nav.bp-activity .bp-short{display:inline}
+#bp-nav.bp-activity [data-menu=all]{border-left:1px solid #ffffff30;padding-left:18px}
+#bp-menu[open]{
+ display:block;position:fixed;z-index:99999;inset:var(--bp-y,0px) var(--bp-x,0px) auto auto;
+ width:min(94vw,872px);height:auto;max-width:100vw;max-height:calc(100dvh - var(--bp-y,0px) - 8px);
+ padding:0 22px 16px;margin:0;background:#fffefa;border:1px solid #c5d7cf;border-radius:0 0 12px 12px;
+ box-shadow:0 18px 50px #112e3b33;overflow:auto;overscroll-behavior:contain;color-scheme:light;
+}
+#bp-menu::backdrop{background:rgba(8,31,35,.26)}
+#bp-menu .bp-title{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#fffefa;z-index:1;padding:6px 0 4px;margin-bottom:6px}
+#bp-menu .bp-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#bp-menu h2,#bp-menu h3,#bp-menu p,#bp-menu section{all:unset;display:block;box-sizing:border-box;margin:0}
+#bp-menu h2{font:720 18px/1.25 BPMenu,Arial,sans-serif}
+#bp-menu h3{color:#016458;text-transform:uppercase;letter-spacing:.09em;font:740 11px/1.45 BPMenu,Arial,sans-serif;padding:3px 7px 8px;border-bottom:1px solid #cbd7d2;margin-bottom:4px}
+#bp-menu [data-bp]{width:100%;padding:9px 7px;white-space:normal;flex-direction:column;align-items:start;gap:3px;border-radius:5px;scroll-margin-top:63px}
+#bp-menu [data-bp] strong{font:680 14px/1.25 BPMenu,Arial,sans-serif;color:#112f3a}
+#bp-menu [data-bp] small,#bp-menu p{font:450 12.5px/1.35 BPMenu,Arial,sans-serif;color:#455d61}
+#bp-menu p{padding-top:10px;border-top:1px solid #cbd7d2;margin-top:10px}
+#bp-menu button{padding:0 8px;border-radius:5px;font-size:13px}
+#bp-menu :is(a,button):is(:hover,:focus-visible),#bp-menu [aria-current=page]{background:#e3f2eb}
+#bp-menu.bp-tools{width:min(94vw,625px)}
+#bp-menu.bp-tools .bp-columns{grid-template-columns:repeat(2,minmax(0,1fr))}
+#bp-menu.bp-tools section:first-child,#bp-menu.bp-results section:not(:first-child),#bp-menu.bp-results p{display:none}
+#bp-menu.bp-results{width:min(94vw,335px)}
+#bp-menu.bp-results .bp-columns{display:block}
+@media(max-width:1059px){
+ #bp-nav.bp-review .bp-row{flex-wrap:wrap;gap:0 15px;padding-top:5px}
+ #bp-nav.bp-review .bp-analyses{order:4;width:100%;justify-content:space-between;border-top:1px solid #d0dbd6;margin-top:5px;gap:5px}
+ #bp-nav .bp-analyses a{height:43px}
+ #bp-nav.bp-review [data-menu=all]{display:inline-flex}
+ #bp-nav.bp-review [data-menu=tools],#bp-nav .bp-analyses::after,#bp-nav.bp-review [data-bp=world] .bp-long{display:none}
+ #bp-nav.bp-review [data-bp=world] .bp-short{display:inline}
+}
+@media(max-width:850px){
+ #bp-nav.bp-activity [data-menu=tools],#bp-nav.bp-activity [data-menu=results],#bp-nav.bp-activity .bp-place{display:none}
+ #bp-nav.bp-activity [data-bp=back]{margin-right:auto}
+ #bp-nav.bp-activity [data-menu=all]{border:none;padding:0}
+}
+@media(max-width:760px){
+ #bp-nav.bp-review .bp-row{gap:0 12px}
+ #bp-nav.bp-review .bp-brand{font-size:17px}
+ #bp-nav .bp-brand svg{width:26px}
+ #bp-nav.bp-review [data-bp=world]{padding:0 9px}
+ #bp-nav.bp-review :is(a:not(.bp-brand),button){font-size:13px}
+ #bp-nav .bp-analyses .bp-short{display:inline}
+ #bp-nav .bp-analyses .bp-long{display:none}
+ #bp-menu[open]{width:100vw;right:0;max-height:calc(100dvh - var(--bp-y,0px));padding-inline:4vw}
+ #bp-menu[open] .bp-columns{grid-template-columns:minmax(0,1fr);gap:15px}
+}
+@media(max-width:375px){
+ #bp-nav.bp-review .bp-row,#bp-nav.bp-activity .bp-row{gap:0 8px}
+ #bp-nav .bp-brand svg,#bp-nav [data-bp=world] svg{display:none}
+ #bp-nav.bp-activity [data-bp=back]{padding:0 6px}
+ #bp-nav.bp-review .bp-brand{font-size:16px}
+ #bp-nav .bp-analyses a,#bp-nav.bp-activity :is(a,button){font-size:12px!important}
+}
+@media(max-height:480px) and (orientation:landscape){
+ #bp-nav.bp-review .bp-row{padding:0}
+ #bp-nav.bp-review .bp-analyses{margin:0}
+ #bp-nav.bp-review .bp-analyses a{height:36px;min-height:36px}
+}
+@media print{#bp-nav,#bp-menu{display:none!important}}
+</style><script>if(self!==top)document.documentElement.classList.add("bp-embedded")</script><style>
+/* Scope activity overrides separately from the bar and its menu. */
+html:has(body[data-bp-activity]), #workspace.strategy {
+  scroll-padding-top:calc(var(--bp-h) + 8px);
+}
+body[data-bp-activity] > .skip:focus {
+  position:fixed;
+  top:calc(var(--bp-h) + 6px);
+  z-index:20;
+}
+body[data-bp-activity] .bp-context {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+[data-bp-activity="Fieldwork"] aside {top:calc(var(--bp-h) + 24px)}
+[data-bp-activity="Game-review"] aside {top:calc(var(--bp-h) + 20px)}
+[data-bp-activity="Review"] section a {color:var(--forest)}
+[data-bp-activity="Population"] #read {font-size:14px;padding:7px 14px}
+[data-bp-activity="Hearing"] .bp-context {margin:clamp(16px,3vh,36px) 0 16px}
+[data-bp-activity="Hearing"] .kicker {margin:0;flex-wrap:wrap;gap:8px 18px}
+.bp-hearing-controls {display:flex;gap:10px}
+.bp-hearing-controls button {font-size:14px;padding:9px 14px}
+[data-bp-activity="Hearing"] .access-links {display:flex;flex-wrap:wrap;gap:16px}
+#lab > .tray {max-height:45dvh;overflow:auto;flex-shrink:0}
+#lab > #bp-nav, #theatre > #bp-nav {flex:none}
+
+/* The research view changes between evidence and simulations. Its live
+   status stays beside the local controls, independent of the return link. */
+#research-links .wrap {min-height:30px;padding-block:5px}
+#research-links #research-mode {font-size:13px}
+[data-bp-activity="Research"] #mast .wrap {min-height:60px}
+[data-bp-activity="Research"] #mast .brand {font-size:16px;letter-spacing:-.35px;color:var(--accent)}
+@media (min-width:941px) {
+  [data-bp-activity="Research"] #work.laboratory #cinema {top:calc(var(--bp-h) + 10px)}
+}
+@media (max-width:940px) {
+  [data-bp-activity="Research"] #mast .wrap {padding-top:6px}
+  [data-bp-activity="Research"] #nav {height:42px}
+}
+
+/* Clinic viewport calculations include the local masthead and the bar. */
+[data-bp-activity="Clinic"] {--header:54px}
+#mast #resources {width:auto;padding:0 8px;font-size:13px;font-weight:600;white-space:nowrap}
+@media (min-width:811px) {
+  [data-bp-activity="Clinic"] #mast .brand {display:none}
+}
+@media (min-width:1000px) {
+  [data-bp-activity="Clinic"] #city {
+    min-height:max(510px,calc(100svh - var(--header) - var(--dock) - var(--bp-h)));
+  }
+  [data-bp-activity="Clinic"] .encounter {min-height:calc(100svh - var(--header) - 98px - var(--bp-h))}
+}
+@media (max-width:810px) {
+  [data-bp-activity="Clinic"] #clinic.expanded #stage {
+    height:max(230px,calc(100svh - 115px - var(--bp-h)));
+  }
+}
+@media (max-width:480px) {
+  [data-bp-activity="Clinic"] #mast .brand {font-size:15px;gap:6px;padding-left:10px}
+  [data-bp-activity="Clinic"] #mast .brand svg {display:none}
+  [data-bp-activity="Clinic"] #mast .utility {padding-right:4px;gap:2px}
+}
+
+/* The original film and strategy game share a document. Their local controls
+   remain in their own rows. Keep film controls in view in both fullscreen modes. */
+[data-bp-activity="Explore"] main > header {min-height:60px}
+[data-bp-activity="Explore"] main > header .brand {font-size:18px;letter-spacing:-.4px}
+#workspace.strategy #game .g-logo {display:none}
+#workspace.strategy #game .g-header {justify-content:flex-end;padding:8px 0}
+#workspace.strategy #game .g-status {justify-content:flex-start}
+#workspace.strategy #game[data-phase=intro] {min-height:calc(100dvh - var(--bp-h))}
+#theatre:is(:fullscreen,.max) {padding-top:var(--bp-h)}
+#theatre:is(:fullscreen,.max) > #bp-nav {position:absolute;inset:0 0 auto}
+#theatre:is(:fullscreen,.max) #stage {width:min(100%,calc((100dvh - 64px - var(--bp-h))*16/9))}
+@media (max-width:930px) {
+  #workspace.strategy #game .g-header {justify-content:space-between}
+  #workspace.strategy #game .g-status {justify-content:center}
+}
+@media (max-width:425px) {
+  [data-bp-activity="Explore"] main > header .brand {font-size:14px}
+  /* Keep the film's primary controls in view on a 320px phone. */
+  .ix-context > span:first-child {border:0}
+  .ix-context .ig-film-links {justify-content:space-between;gap:4px}
+  .ix-context .ig-film-links .ig-lab {padding-inline:5px}
+  .ix-context .ig-film-links .ig-film-study svg {display:none}
+  .ix-context .ig-film-links .g-launch {margin:0;width:auto;font-size:13px;padding:8px}
+}
+
+/* Leave room above the smaller study, equity and reader dialogs. The
+   fixed bar belongs to the top dialog so it stays clickable outside it. */
+[data-bp-activity="Explore"] :is(#workspace:not(.strategy), dialog.sg-sheet) {
+  top:var(--bp-h);
+  max-height:calc(100dvh - var(--bp-h) - 16px);
+}
+:is(#workspace:not(.strategy), dialog.sg-sheet) > #bp-nav {position:fixed;inset:0 0 auto}
+[data-bp-activity="Explore"]:not(:has(> #bp-nav)),
+#workspace.strategy:not(:has(> #bp-nav)) {padding-top:var(--bp-h)}
+</style></head>
+<body data-bp-activity="Review"><div id="bp-nav" role="navigation" aria-label="BP Trial Lab" class="bp-activity"><div class="bp-row"><a href="index.html" data-bp="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M19 12H5M11 6L5 12 11 18"/></svg><span>Back to results</span></a><span class="bp-place">BP Trial Lab &nbsp; / &nbsp; <span>Reader review</span></span><button type="button" data-menu="results" aria-haspopup="dialog" aria-controls="bp-menu" aria-expanded="false">Results<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 9L12 15 18 9"/></svg></button><button type="button" data-menu="tools" aria-haspopup="dialog" aria-controls="bp-menu" aria-expanded="false">Trial tools<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 9L12 15 18 9"/></svg></button><a href="Harbour.html" data-bp="world" aria-label="Explore a trial in 3D"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2 21 7 21 17 12 22 3 17 3 7Z M3 7 12 12 21 7M12 12V22"/></svg><span class="bp-long">Explore a trial in 3D</span><span class="bp-short">3D trial</span></a><button type="button" data-menu="all" aria-haspopup="dialog" aria-controls="bp-menu" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6H21M3 12H21M3 18H21"/></svg>Menu</button></div></div>
+
 <main>
 <small>FACILITATOR WORKSPACE</small><h1>Aggregate review</h1>
 <p class="lead">Use group counts only. Files are read in this tab and stay on your device. The checks never update the simulation. Keep detailed reports private, especially when groups are small.</p>
 <div class="grid">
-<section><small>01 &nbsp; / &nbsp; READER TEST</small><h2>Can readers use the journey?</h2>
+<section><small>01 &nbsp; / &nbsp; READER TEST</small><h2>Can readers use the journey?</h2><a href="Explore.html?film=1">Open the 90-second film</a>
 <p>Select the final JSON exports from one or more distinct groups. Each group needs at least three contributions. The report checks duplicate exports, tasks completed, requests for help and understanding.</p>
 <div class="buttons"><button id="groupBtn">Choose group files</button><button class="alt" id="emptyGroup">Blank tally</button></div>
 <input type="file" id="group" accept=".json" multiple hidden></section>
@@ -136,4 +342,167 @@ Use 0 known and 0 yes only when nobody has a known status for that item. Never s
 ## Community counts
 `+pt);function _e(){J="",oe="",g("warning").textContent="",g("results").replaceChildren(),g("report").hidden=!0,g("empty").hidden=!1,g("group").value=g("areas").value=""}for(let e of["group","areas"])g(e+"Btn").onclick=()=>g(e).click(),g(e).onchange=async()=>{let s=Array.from(g(e).files);if(_e(),!!s.length)try{if(s.length>100||s.some(n=>n.size>16384||!n.name.toLowerCase().endsWith(e==="group"?".json":".csv")))throw new Error;let t=await Promise.all(s.map(n=>n.text()));J=e==="group"?ge(t):Oe(t[0]),oe=e==="group"?"Group-review.md":"Area-check.md",g("guide").open=!1,g("report").hidden=!1,g("empty").hidden=!0,Re(g("results"),J),g("results").focus(),g("report").scrollIntoView()}catch(t){g("warning").textContent=e==="areas"&&t instanceof RangeError?t.message:"Check the template and counts. Use up to 100 group JSON files or one CSV, at most 16 KiB per file."}};g("save").onclick=()=>J&&W(oe,J,"text/markdown;charset=utf-8");g("template").onclick=()=>W("area-template.csv",Se);g("emptyGroup").onclick=()=>{let e=Array.from(crypto.getRandomValues(new Uint8Array(8)),s=>s.toString(16).padStart(2,"0")).join("");W("Blank-tally-"+e+".json",JSON.stringify(L(e),null,2),"application/json")};g("print").onclick=()=>window.print();g("clear").onclick=_e;})();
 </script>
-</body></html>
+<script>// Menu links remain relative to this edition, including a locally extracted copy.
+(() => {
+  const nav = document.getElementById('bp-nav')
+  if (!nav || self !== top) return
+  const review = nav.classList.contains('bp-review')
+  const sections = {overview:'results', forest:'pairwise', tsa:'TSA', network:'NMA', methods:'Methods'}
+  const params = new URLSearchParams(location.search)
+  const key = params.get('desk')
+  const page = Object.hasOwn(sections, key) ? key : 'overview'
+  const desk = document.getElementById('atlas5')
+  const deskTitle = document.getElementById('section5')
+  if (review) nav.querySelector('[data-bp="'+page+'"]').setAttribute('aria-current','page')
+  const back = nav.querySelector('[data-bp="back"]')
+  const prefix = back?.getAttribute('href').startsWith('../') ? '../' : ''
+  const last = 'bp-trial-lab:4.2:review', restore = last + ':restore'
+  function read(k) {
+    try { return JSON.parse(sessionStorage.getItem(k)) } catch { return null }
+  }
+  function write(k, value) {
+    try { sessionStorage.setItem(k,JSON.stringify(value)) } catch { /* the static links still work */ }
+  }
+  function remember() {
+    const panels = [...document.querySelectorAll('main details[open][id]')].map(el=>el.id)
+    write(last, {page,hash:location.hash,panels,scroll:scrollY})
+  }
+  function resume() {
+    const saved = read(restore)
+    if (!saved) return
+    write(restore,null)
+    if (saved.page!==page || saved.hash!==location.hash) return
+    if (Array.isArray(saved.panels)) for (const id of saved.panels) {
+      const panel=document.getElementById(id)
+      if (panel?.tagName==='DETAILS') panel.open=true
+    }
+    if (Number.isFinite(saved.scroll)) document.fonts.ready.then(()=>{
+      requestAnimationFrame(()=>window.scrollTo({top:saved.scroll,behavior:'instant'}))
+    })
+  }
+  if (review) {
+    resume()
+    document.addEventListener('click', e=>{
+      const a=e.target.closest('a[href]')
+      if (a && !a.hasAttribute('download') && /\.html(?:[?#]|$)/.test(a.href)) remember()
+    },true)
+  } else {
+    const saved=read(last)
+    if (saved && Object.hasOwn(sections,saved.page) && typeof saved.hash==='string' &&
+        (!saved.hash || saved.hash.startsWith('#'))) {
+      const route=saved.page==='overview' ? '' : '?desk='+saved.page
+      back.setAttribute('href',prefix+'index.html'+route+saved.hash)
+      back.querySelector('span').textContent='Back to '+sections[saved.page]
+      back.addEventListener('click',()=>write(restore,saved))
+    }
+    const label=nav.querySelector('.bp-place span')
+    if (desk && deskTitle) {
+      // The research desk changes panels in place, leaving the entry URL intact.
+      const update=()=>{
+        label.textContent=desk.open ? (deskTitle.textContent || 'Research desk') : '3D trial'
+      }
+      const observer=new MutationObserver(update)
+      observer.observe(desk,{attributeFilter:['open']})
+      observer.observe(deskTitle,{childList:true})
+      update()
+    }
+    if (params.get('film')==='1') label.textContent='90-second film'
+  }
+
+  let menu, trigger
+  function place() {
+    const box=trigger.getBoundingClientRect()
+    const topEdge=Math.max(0,Math.min(nav.getBoundingClientRect().bottom,innerHeight/3))
+    const offset=innerWidth<=760?0:Math.max(10,Math.min(innerWidth-menu.offsetWidth-10,
+      innerWidth-box.right-(menu.offsetWidth-box.width)/2))
+    menu.style.setProperty('--bp-x',offset+'px')
+    menu.style.setProperty('--bp-y',topEdge+'px')
+  }
+  function createMenu() {
+    document.body.insertAdjacentHTML('beforeend', "<dialog id=\"bp-menu\" aria-labelledby=\"bp-caption\"><div class=\"bp-title\"><h2 id=\"bp-caption\">Menu</h2><button type=\"button\" aria-label=\"Close menu\" autofocus>Close <svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M6 6L18 18M18 6L6 18\"/></svg></button></div><div class=\"bp-columns\"><section><h3>Review results</h3><a data-bp=\"overview\" href=\"index.html\"><strong>Results overview</strong><small>All three review findings</small></a><a data-bp=\"forest\" href=\"index.html?desk=forest\"><strong>Pairwise meta-analysis</strong><small>Do chatbots lower blood pressure?</small></a><a data-bp=\"tsa\" href=\"index.html?desk=tsa\"><strong>Trial sequential analysis</strong><small>Is the evidence sufficient?</small></a><a data-bp=\"network\" href=\"index.html?desk=network\"><strong>Network meta-analysis</strong><small>How do the technologies compare?</small></a><a data-bp=\"methods\" href=\"index.html?desk=methods\"><strong>Studies and methods</strong><small>Study selection and risk of bias</small></a></section><section><h3>Plan a future trial</h3><a data-bp=\"simulate\" href=\"Harbour.html?desk=simulation\"><strong>Simulate 20,000 trials</strong><small>Change assumptions and compare designs.</small></a><a data-bp=\"planner\" href=\"Planner.html\"><strong>Plan a trial</strong><small>Explore sample size and allocation.</small></a><a data-bp=\"settings\" href=\"Settings.html\"><strong>Compare study settings</strong><small>South Africa, Nigeria and Uganda</small></a><a data-bp=\"field\" href=\"Fieldwork.html\"><strong>Planning resources</strong><small>Check staffing and resource needs.</small></a><a data-bp=\"lab\" href=\"Research.html?section=trial\"><strong>Research lab</strong><small>Explore a simulated trial in detail.</small></a></section><section><h3>Virtual trial and community</h3><a data-bp=\"world\" href=\"Harbour.html\"><strong>Explore a trial in 3D</strong><small>Follow a patient or choose a role.</small></a><a data-bp=\"film\" href=\"Explore.html?film=1\"><strong>Watch the 90-second film</strong><small>Take a guided tour of the original clinic.</small></a><a data-bp=\"stills\" href=\"Harbour.html?stills=1\"><strong>Use the low-data version</strong><small>Follow the story with still images.</small></a><a data-bp=\"illustrated\" href=\"Clinic.html\"><strong>Illustrated clinic</strong><small>Explore five chapters in pictures.</small></a><a data-bp=\"community\" href=\"Population.html\"><strong>Explore the community</strong><small>Examine access in a fictional population.</small></a><a data-bp=\"policy\" href=\"Hearing.html\"><strong>Join a policy hearing</strong><small>Consider service costs and inequalities.</small></a><a data-bp=\"game\" href=\"Explore.html?game=1\"><strong>Play the strategy game</strong><small>Make decisions under pressure.</small></a></section></div><p>The planning tools and virtual experiences use hypothetical scenarios.</p></dialog>")
+    menu=document.getElementById('bp-menu')
+    menu.querySelectorAll('a[data-bp]').forEach(a=>{
+      if (prefix) a.setAttribute('href',prefix+a.getAttribute('href'))
+    })
+    menu.querySelector('button').addEventListener('click',()=>menu.close())
+    menu.addEventListener('click',e=>{
+      if (e.target.closest('a[href]')) {menu.close();return}
+      if (e.target!==menu) return
+      const r=menu.getBoundingClientRect()
+      if (e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) menu.close()
+    })
+    menu.addEventListener('close',()=>{
+      trigger.setAttribute('aria-expanded','false')
+      trigger.focus({preventScroll:true})
+      window.removeEventListener('resize',place)
+    })
+    // Keep Escape and game shortcuts local to the top dialog.
+    window.addEventListener('keydown',e=>{
+      if (!menu.open) return
+      e.stopImmediatePropagation()
+      if (e.key==='Escape') {e.preventDefault();menu.close()}
+    },true)
+    window.addEventListener('pageshow',e=>{if (e.persisted && menu.open) menu.close()})
+  }
+  nav.addEventListener('click',e=>{
+    const button=e.target.closest('button[data-menu]')
+    if (!button) return
+    e.preventDefault()
+    e.stopPropagation()
+    if (!menu) createMenu()
+    trigger=button
+    const tool=desk?.open && desk.querySelector('[data-tool][aria-current]')?.dataset.tool
+    for (const a of menu.querySelectorAll('a[data-bp]')) {
+      const current=review ? a.dataset.bp===page :
+        desk?.open ? tool==='simulation' && a.dataset.bp==='simulate' :
+        desk ? a.dataset.bp===(params.get('stills')==='1'?'stills':'world') : a.href===location.href
+      if (current) a.setAttribute('aria-current','page')
+      else a.removeAttribute('aria-current')
+    }
+    const kind=button.dataset.menu
+    menu.className='bp-'+kind
+    menu.querySelector('#bp-caption').textContent={tools:'Trial tools',results:'Results',all:'Menu'}[kind]
+    button.setAttribute('aria-expanded','true')
+    menu.showModal()
+    menu.scrollTop=0
+    place()
+    window.addEventListener('resize',place)
+  })
+})()
+</script><script>
+// The native top layer makes controls outside an open modal inert. Keep
+// one live bar with the active view and restore it when the view closes.
+(() => {
+  const nav = document.getElementById('bp-nav');
+  if (!nav || window.self !== window.top) return;
+  const workspace = document.querySelector('dialog#workspace, dialog#lab');
+  if (!workspace) return;
+
+  const theatre = document.getElementById('theatre');
+  const label = nav.querySelector('.bp-place span');
+  const original = label.textContent;
+  function placeNav() {
+    const guide = document.querySelector('dialog.sg-sheet[open]');
+    const fullFilm = theatre && (document.fullscreenElement === theatre || theatre.classList.contains('max'));
+    const host = guide || (workspace.open ? workspace : fullFilm ? theatre : document.body);
+    if (nav.parentElement !== host) host.prepend(nav);
+    if (theatre) {
+      label.textContent = guide ? 'Study guide'
+        : workspace.open ? (workspace.classList.contains('strategy') ? 'Strategy game'
+          : document.getElementById('workspace-title').textContent)
+        : '90-second film';
+    } else {
+      label.textContent = workspace.open ? 'Population lab' : original;
+    }
+  }
+  const observer = new MutationObserver(placeNav);
+  observer.observe(workspace, {attributeFilter: ['class', 'open']});
+  if (theatre) {
+    // The study guide is mounted on demand and removes itself on close.
+    observer.observe(document.body, {childList: true});
+    observer.observe(theatre, {attributeFilter: ['class']});
+    document.addEventListener('fullscreenchange', placeNav);
+  }
+  placeNav();
+})();
+</script></body></html>
