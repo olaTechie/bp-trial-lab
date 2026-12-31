@@ -1,14 +1,21 @@
-BP Trial Lab    /    Harbour City · 4.0
+BP Trial Lab 4.1
+Chatbots and blood pressure
+
+Extract the entire folder, then open index.html. The overview summarises the trial evidence. Choose a figure to explore the pooled estimate, sequential monitoring plans or treatment network. Studies and methods gives the review flow, study details and data downloads.
+
+Future trial opens an optional set of activities. The simulations use hypothetical assumptions and synthetic participants. Choose Harbour City for the 3D clinic, Harbour.html?stills=1 for the lighter route, Clinic.html for the illustrated visit or Explore.html?film=1 for the original film. The planner and research lab retain their own links. Use a recent browser with scripting enabled for interactive controls. Keep all files together.
+
+BP Trial Lab    /    Harbour City · 4.1
 Four roles in one city · The empty chair
 
-Open index.html in a recent browser after extracting the entire folder.
+Open Harbour.html in a recent browser after extracting the entire folder.
 Keep the adjacent images, films and research tools together. The experience
 uses synthetic data and requires no account. There is no sound.
 
 CHOOSE A PLAYBACK MODE
 
 Choose Use stills to skip the 3D renderer and film in the role journey.
-Open index.html?stills=1 directly to avoid loading 3D on startup. Film and
+Open Harbour.html?stills=1 directly to avoid loading 3D on startup. Film and
 3D are available on request. The research desk and role decisions remain
 available. If a film cannot load, the player switches to still scenes.
 Open Study guide on the home screen for all four roles and the illustrated clinic.
