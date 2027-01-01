@@ -277,3 +277,31 @@ tr th:first-child{white-space:nowrap}
   .nma-gain button{min-width:38px}
   .nma-or{margin:25px 15px 43px;font-size:13px}
 }
+
+/* Explanations follow the active graph, before the numerical tables. */
+#sentence {max-width:930px}
+#interpretation {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  border-top:2px solid var(--green);
+  padding:22px 0 25px;
+  gap:clamp(20px,3vw,42px);
+  break-inside:avoid
+}
+#interpretation h2 {
+  font-size:clamp(22px,1.94vw,27px);
+  line-height:1.16;
+  color:var(--green);
+  margin-bottom:8px
+}
+#interpretation p {font-size:15px;line-height:1.55;text-wrap:pretty}
+@media (max-width:900px){
+  #interpretation {grid-template-columns:minmax(0,1fr);gap:18px}
+  #interpretation p {max-width:72ch}
+  #interpretation h2 {margin-bottom:5px}
+}
+@media print{
+  #interpretation {grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  #interpretation h2 {font-size:14pt}
+  #interpretation p {font-size:10pt}
+}

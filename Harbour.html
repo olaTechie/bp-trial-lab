@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#08171e">
-<title>Explore a trial in 3D · BP Trial Lab 4.2</title>
+<title>Explore a trial in 3D · BP Trial Lab 4.3</title>
 <meta name="description" content="Explore a virtual hypertension trial. Follow a patient, protect masking, examine the evidence and compare AI coaching with scripted support.">
 <meta property="og:image" content="https://olatechie.github.io/bp-trial-lab/Opening.jpg">
 <script>(()=>{
@@ -1761,7 +1761,78 @@ html {scroll-padding-top: var(--bp-h)}
   .cover #intro .introactions button {font-size: 12px; padding: 5px 8px; min-height: 34px; flex: none}
   .cover:not(.playing):not(.walking) #intro #light5 {min-height: 28px; margin: 3px 0 0; font-size: 12px}
 }
-</style></head>
+</style><style>
+/* Compact, in-flow reading notes for the three existing result surfaces. */
+.scenario43 {
+  --note43-accent: #00685c;
+  --note43-text: #133037;
+  --note43-body: #35535a;
+  --note43-line: #bfd3cc;
+  margin: 14px 0 0;
+  border-top: 1px solid var(--note43-line);
+  font-size: 14px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+#board .scenario43 {
+  --note43-accent: #81ecd4;
+  --note43-text: #f6f8f6;
+  --note43-body: #c3d5dc;
+  --note43-line: #34505b;
+  border: 0;
+  border-bottom: 1px solid var(--note43-line);
+  margin: 0 clamp(15px, 3vw, 24px);
+  padding-bottom: 10px;
+}
+.scenario43.scenario43 > summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4px 16px;
+  cursor: pointer;
+  padding: 12px 3px 3px 0;
+  color: var(--note43-accent);
+  line-height: 1.42;
+  font-size: 14px;
+  list-style: none;
+}
+.scenario43 > summary::-webkit-details-marker {display:none}
+.scenario43 > summary span {
+  font-size: 11px;
+  font-weight: 720;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.scenario43 > summary strong {
+  grid-column: 1;
+  color: var(--note43-text);
+  font-weight: 590;
+  text-wrap: pretty;
+}
+.scenario43 > summary::after {
+  content: '';
+  grid-row: 1 / span 2;
+  grid-column: 2;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid;
+  border-bottom: 2px solid;
+  transform: rotate(45deg);
+}
+.scenario43[open] > summary::after {transform: rotate(225deg)}
+.scenario43 > summary:hover span {text-decoration: underline; text-underline-offset: 3px}
+.scenario43 > summary:focus-visible {outline: 2px solid var(--note43-accent); outline-offset: 3px}
+.scenario43.scenario43 > p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--note43-body);
+  max-width: 80ch;
+  margin: 6px 0;
+}
+.scenario43.scenario43 > p:last-child {color: var(--note43-accent); font-weight: 560}
+
+</style>
+</head>
 <body class="cover"><div id="bp-nav" role="navigation" aria-label="BP Trial Lab" class="bp-activity"><div class="bp-row"><a href="index.html" data-bp="back"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M19 12H5M11 6L5 12 11 18"/></svg><span>Back to results</span></a><span class="bp-place">BP Trial Lab &nbsp; / &nbsp; <span>3D trial</span></span><button type="button" data-menu="results" aria-haspopup="dialog" aria-controls="bp-menu" aria-expanded="false">Results<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 9L12 15 18 9"/></svg></button><button type="button" data-menu="tools" aria-haspopup="dialog" aria-controls="bp-menu" aria-expanded="false">Trial tools<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M6 9L12 15 18 9"/></svg></button><button type="button" data-menu="all" aria-haspopup="dialog" aria-controls="bp-menu" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M3 6H21M3 12H21M3 18H21"/></svg>Menu</button></div></div>
 <header><button id="home" title="Opening view" aria-label="Opening scene in Harbour City"><svg viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect x="0" y="0" width="36" height="36" rx="11" fill="currentColor"/><path d="M5 18h7l3-10 6 20 3-10h7" stroke="#10272a" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>Opening scene</button><span id="coverShift">Evening clinic</span><div class="space"></div>
 <button id="research5" data-icon="chart" aria-label="Research desk">Research desk</button><button id="progress5" class="outlined"><span>My progress</span> <b id="tally5"></b></button>
@@ -1828,7 +1899,7 @@ html {scroll-padding-top: var(--bp-h)}
 </div>
 </main>
 <dialog id="guide4" aria-labelledby="guideTitle">
- <div class="cap4"><span>BP TRIAL LAB &nbsp; / &nbsp; 4.2</span><button id="dismiss4" aria-label="Close study guide" autofocus>Close ×</button></div>
+ <div class="cap4"><span>BP TRIAL LAB &nbsp; / &nbsp; 4.3</span><button id="dismiss4" aria-label="Close study guide" autofocus>Close ×</button></div>
  <h2 id="guideTitle">What does AI add?</h2>
  <p>Follow one visit, then test what a trial could tell us about AI coaching for high blood pressure. All patients and residents are fictional.</p>
  <div class="dest4">
@@ -6935,7 +7006,156 @@ three/build/three.module.js:
   }
   sync();
 })();
-</script></body></html>
+</script><script>
+// Read the rendered outputs. The three models keep their own data, controls and random draws.
+(() => {
+  const find = (root, selector) => root.querySelector(selector)
+  const text = (root, selector) => find(root, selector).textContent.trim()
+  const notes = new Map()
+
+  // Keep a native disclosure and its open state across repaints, including slider changes.
+  function explain(anchor, key, headline, meaning, limits, research) {
+    let note = notes.get(key)
+    if (!note) {
+      note = document.createElement('details')
+      note.className = 'scenario43'
+      note.id = 'scenario43-' + key
+      note.innerHTML = '<summary><span>What this means</span><strong></strong></summary><p></p><p></p><p></p>'
+      notes.set(key, note)
+    }
+    const lines = [headline, meaning, limits, research]
+    note.querySelectorAll('strong,p').forEach((el, i) => {
+      if (el.textContent !== lines[i]) el.textContent = lines[i]
+    })
+    if (anchor.nextElementSibling !== note) anchor.after(note)
+  }
+
+  function trial(root) {
+    const label = key => text(root, '[data-xp-label="' + key + '"]').replace(/\.0(?= |%)/, '')
+    const effect = Number(find(root, '#xp5-effect').value)
+    const rate = text(root, '.xp-live-head strong')
+    const total = text(root, '.xp-statement b').split(' ')[0]
+    const error = text(root, '.xp-data .xp-stat:last-child strong').split(' ')[0]
+    const follow = ['q0', 'q1', 'q2'].map(label)
+    const availability = new Set(follow).size === 1 ? follow[0] + ' in each country' :
+      follow[0] + ' in South Africa, ' + follow[1] + ' in Nigeria and ' + follow[2] + ' in Uganda'
+    // This is the same batch as the curve. The saved analysis uses different draws.
+    const other = effect === 1 ? 2 : 1
+    const row = find(root, '[data-live="table"] tbody').rows[other * 10]
+    const alternative = row.cells[2].textContent
+    const headline = effect ?
+      `If AI lowered systolic BP by an extra ${effect} mmHg, ${rate} of simulated trials detected it. At ${other} mmHg, power was ${alternative}.` :
+      `With equal effects, ${rate} of simulated trials gave false positives in favour of AI.`
+    const meaning = effect ?
+      'Power describes how often this design could detect a benefit if it exists. No trial in the review compared AI directly with scripted coaching.' :
+      'The test allows a 2.5% chance of declaring AI superior when it adds no benefit over scripted coaching. A batch of 20,000 trials can differ from that rate by chance.'
+    const research = !effect ?
+      'In a direct trial, collect BP independently in both groups. Selectively missing high readings in one group could create a misleading advantage.' :
+      'Agree the smallest worthwhile benefit with patients before choosing group sizes. Pilot six-month BP checks even for people who stop coaching.'
+    explain(find(root, '[data-live="curve"]'), 'trial', headline, meaning,
+      `For ${total} participants, the model assumes a residual SD of ${label('sd')} and BP availability of ${availability}, independent of outcomes. The standard error of ${error} percentage points reflects only the random draws.`,
+      research)
+  }
+
+  function council(root) {
+    const district = text(root, '.districtBar[aria-pressed=true] b')
+    const count = text(root, '#districtDetail h3')
+    const gap = text(root, '.c5stats > div:nth-child(2) b').replace(' pp', '')
+    const shortage = find(root, '.c5stats .short')
+    explain(find(root, '.c5split'), 'council',
+      `In ${district}, ${count} residents could join under this offer.`,
+      `The highest and lowest district access rates differ by ${gap} percentage points. Potential access leaves six-month use and blood pressure outcomes unknown.`,
+      shortage ? `The plan is ${shortage.textContent}. The model still counts everyone who could join, so actual delivery could fall short.` :
+        'These fictional estimates depend on device access, help with setup and fees. District averages can hide barriers within households.',
+      `A pilot in ${district} could track who receives an offer, who starts and who continues, then measure BP independently of service use.`)
+  }
+
+  const paper = document.getElementById('paper5')
+  if (paper) {
+    function refresh() {
+      const grid = find(paper, '[data-live="curve"]')
+      if (grid) trial(grid.closest('.xp5'))
+      const city = find(paper, '.cityLedger')
+      if (city) council(city)
+    }
+    new MutationObserver(records => {
+      if (records.some(({target}) => target.matches('#paper5,.xp5,[data-live="curve"],#districtDetail'))) refresh()
+    }).observe(paper, {childList:true, subtree:true})
+    refresh()
+  }
+
+  const board = document.getElementById('board')
+  const contrast = document.getElementById('contrast')
+  if (!board || !contrast) return
+
+  function community() {
+    const name = text(board, '#selection h2')
+    const base = text(board, '#compare option:checked').toLowerCase()
+    const selected = find(board, 'tr.selected')
+    const values = Array.from(selected.querySelectorAll('td'), cell => cell.textContent.trim())
+    const [lower, other, , , publicCost, fees] = Array.from(contrast.querySelectorAll('.lines b'), el => el.textContent)
+    const change = find(contrast, '.hero-number').firstChild.textContent.trim()
+    const range = text(contrast, '.note strong')
+    const [low, high] = range.split(' to ').map(v => Number(v.replace('−','-').replaceAll(',','')))
+    const direction = low < 0 && high > 0 ? ' Either strategy could reach more people.' : ''
+    const target = document.getElementById('target').selectedOptions[0].textContent
+    const budget = document.getElementById('budget').selectedOptions[0].textContent
+    const view = find(board, '[data-tab][aria-pressed=true]').dataset.tab
+    const difference = change === '0' ? 'zero' : change.replace(/^[+−]/,'') + (change.startsWith('−') ? ' fewer' : ' more')
+    const paired = `Compared with ${base}, the median change in active users was ${change} at six months. The middle 95% of paired changes ran from ${range}.${direction}`
+    let headline, meaning, pilot
+    switch (view) {
+      case '0':
+        headline = `The median change with ${name.toLowerCase()} versus ${base} was ${difference} active users at six months.`
+        meaning = `The median change was ${lower} among residents with fewer resources and ${other} among others. ${name} stayed within CU ${budget} in ${values[3]} of runs. The dashed line marks your goal of ${target} users.`
+        pilot = 'Track starts and continued use by household resources. Check whether help at sign-up lasts through month six.'
+        break
+      case '1':
+        headline = `With ${name.toLowerCase()}, median use was ${values[0]} in households with fewer resources and ${values[1]} in other households.`
+        meaning = `Compared with ${base}, the median changes were ${lower} users and ${other} users respectively. A citywide total can hide these differences.`
+        pilot = 'Measure who gets support and who continues in each household group and district.'
+        break
+      case '2':
+        headline = `Median changes with ${name.toLowerCase()} versus ${base} were ${publicCost} in public spending and ${fees} in household fees.`
+        meaning = `The CU ${budget} ceiling flags overspending after delivery. Moving costs between households and the service can leave total costs almost unchanged.`
+        pilot = 'Record delivery costs and household payments separately before assessing affordability.'
+        break
+      case '3':
+        headline = `${name} used a median of ${values[2]} staff hours for loans and setup.`
+        meaning = 'The model protects 400 hours for trial follow-up and issues loans before allocating setup sessions. Failed sessions also use staff time.'
+        pilot = 'Measure staff time per attempt and count unmet requests before expanding support.'
+        break
+      case '4':
+        headline = `With ${name.toLowerCase()}, median use went from ${values[0]} starters to ${values[5]} active residents at six months.`
+        meaning = 'This model allows one intake. A change in who starts can alter later participation because groups may have different chances of continuing.'
+        pilot = 'Follow starters over time and record reasons for stopping, including loss of a device or unaffordable data.'
+        break
+      case '5':
+        headline = `${name} met all four goals together in ${values[3]} of simulated runs.`
+        meaning = `Reaching ${target} users within CU ${budget} still leaves two district tests. Each district must reach the minimum and the gap must stay within the limit.`
+        pilot = 'Check staffing, prices and district access locally before setting service targets.'
+        break
+      default: return
+    }
+    // The fixed comparison is valid only for the matched reference or equal-continuation example.
+    const example = document.querySelector('#sensitivity [data-example][aria-pressed=true]')
+    if ((view === '0' || view === '4') && example && ['0','2'].includes(example.dataset.example)) {
+      const equal = example.dataset.example === '0'
+      const alternate = document.querySelector('#sensitivity [data-example="' + (equal ? 2 : 0) + '"] > b')
+      const delta = alternate.firstChild.textContent.trim()
+      meaning += ` With ${equal ? 'equal chances of continuing' : 'unequal chances of continuing'}, the paired median difference at six months was ${delta} users.`
+    }
+    const limits = view === '0' ? `The middle 95% of paired changes ranged from ${range} active users.${direction}` : paired
+    explain(find(board, '.views'), 'community', headline, meaning,
+      limits + ' These 1,000 simulations describe service use. Blood pressure effects remain unknown.', pilot)
+  }
+  // The source updates this comparison last, after rebuilding the selected table.
+  new MutationObserver(community).observe(contrast, {childList:true})
+  community()
+})()
+
+</script>
+</body></html>
 
 <!--
 The MIT License

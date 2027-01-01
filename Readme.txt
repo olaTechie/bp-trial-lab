@@ -1,13 +1,13 @@
-BP Trial Lab 4.2
+BP Trial Lab 4.3
 Chatbots and blood pressure
 
-Extract the entire folder, then open index.html. The overview summarises the trial evidence. Choose a figure to explore the pooled estimate, sequential monitoring plans or treatment network. Studies and methods gives the review flow, study details and data downloads.
+Extract the entire folder, then open index.html. The overview summarises the trial evidence. Choose a figure to explore the pooled estimate, sequential monitoring plans or treatment network. Each figure explains the selected result, its uncertainty and what a future trial could test. Studies and methods gives the review flow, study details and data downloads.
 
 Use the top row to move between the overview, the three analyses and Methods. Trial tools opens the simulator, planner, research lab and community activities. Choose Explore a trial in 3D to follow a fictional patient or take a role in Harbour City. On a phone choose 3D trial or Menu. For a lighter experience, open the low-data version under Trial tools or Menu.
 
 In an activity, the back link returns to your previous review section in this tab when session storage is available. Menu lists the other sections. Use the scene controls to return to the story within the clinic. Planning scenarios and fictional cases are separate from the review findings. Keep the extracted files together and enable scripting for interactive views.
 
-BP Trial Lab    /    Harbour City · 4.2
+BP Trial Lab    /    Harbour City · 4.3
 Four roles in one city · The empty chair
 
 Open Harbour.html in a recent browser after extracting the entire folder.
